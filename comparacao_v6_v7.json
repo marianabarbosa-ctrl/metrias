@@ -1,0 +1,28 @@
+{
+  "base_MF200": {
+    "termos_distintos": 3655,
+    "nos": 255,
+    "arestas": 4748
+  },
+  "v7": {
+    "registros_corpus": 212,
+    "documentos_com_termos": 146,
+    "documentos_com_termos_selecionados": 145,
+    "termos_distintos_antes_filtro": 2805,
+    "nos": 230,
+    "arestas": 3076,
+    "forca_total_arestas": 7659,
+    "nos_isolados": 0,
+    "componentes_conexos": 1,
+    "maior_componente": 230,
+    "min_ocorrencias": 5,
+    "min_coocorrencias": 2,
+    "contagem": "integral por documento (presença de termo, uma unidade por par distinto em cada documento)",
+    "somente_vocea": false,
+    "score_ano_medio_disponivel": true,
+    "layout": "MDS clássico de similaridade de cosseno da incidência documental; recalcular clusters no VOSviewer",
+    "mapa": "vosviewer_map.txt",
+    "rede": "vosviewer_network.txt"
+  },
+  "observacao": "Base recalculada no mesmo corpus/VOCEA, sem lematização nem compostos explícitos V7."
+}

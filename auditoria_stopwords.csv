@@ -1,0 +1,694 @@
+﻿termo_normalizado;origens;decisao
+a;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+acerca;Stopwords_ISO;excluir
+acessibilidade;;preservar
+acordo;CHAVE_MF200 | CHAVE_MF300;excluir
+adeus;Stopwords_ISO;excluir
+afirmou;CHAVE_MF300;excluir
+agora;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+ai;Stopwords_ISO;excluir
+ainda;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+alem;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+algmas;Stopwords_ISO;excluir
+algo;Stopwords_ISO;excluir
+algumas;CHAVE_MF300 | Stopwords_ISO;excluir
+alguns;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+ali;Stopwords_ISO;excluir
+alto;SciELO acadêmica;excluir
+ambas;Stopwords_ISO;excluir
+ambos;Stopwords_ISO;excluir
+amostra;SciELO acadêmica;excluir
+analisar;SciELO acadêmica;excluir
+analise;SciELO acadêmica;excluir
+ano;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+anos;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+antes;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+ao;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+aonde;Stopwords_ISO;excluir
+aos;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+apenas;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+apesar;CHAVE_MF300;excluir
+apoio;Stopwords_ISO;excluir
+apontar;Stopwords_ISO;excluir
+apos;CHAVE_MF300 | Stopwords_ISO;excluir
+apresentar;SciELO acadêmica;excluir
+aquela;NLTK | Stopwords_ISO;excluir
+aquelas;NLTK | Stopwords_ISO;excluir
+aquele;NLTK | Stopwords_ISO;excluir
+aqueles;NLTK | Stopwords_ISO;excluir
+aqui;CHAVE_MF300 | Stopwords_ISO;excluir
+aquilo;NLTK | Stopwords_ISO;excluir
+area;CHAVE_MF300 | Stopwords_ISO;excluir
+artigo;SciELO acadêmica;excluir
+as;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+assim;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+ate;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+atividade;SciELO acadêmica;excluir
+atras;Stopwords_ISO;excluir
+atraves;CHAVE_MF300 | Stopwords_ISO;excluir
+audiodescricao;;preservar
+avaliacao;SciELO acadêmica;excluir
+avaliar;SciELO acadêmica;excluir
+baixo;Stopwords_ISO;excluir
+banco;CHAVE_MF200 | CHAVE_MF300;excluir
+base;SciELO acadêmica;excluir
+bastante;Stopwords_ISO;excluir
+bem;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+boa;Stopwords_ISO;excluir
+boas;Stopwords_ISO;excluir
+bom;Stopwords_ISO;excluir
+bons;Stopwords_ISO;excluir
+braille;;preservar
+brasil;CHAVE_MF200 | CHAVE_MF300;excluir
+breve;Stopwords_ISO;excluir
+ca;Stopwords_ISO;excluir
+cada;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+camara;CHAVE_MF200 | CHAVE_MF300;excluir
+caminho;Stopwords_ISO;excluir
+capital;CHAVE_MF300;excluir
+caracteristica;SciELO acadêmica;excluir
+carlos;CHAVE_MF200 | CHAVE_MF300;excluir
+casa;CHAVE_MF200 | CHAVE_MF300;excluir
+caso;CHAVE_MF200 | CHAVE_MF300;excluir
+catorze;Stopwords_ISO;excluir
+cedo;Stopwords_ISO;excluir
+cega;;preservar
+cegas;;preservar
+cego;;preservar
+cegos;;preservar
+cegueira;;preservar
+cento;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+central;CHAVE_MF300;excluir
+centro;CHAVE_MF300;excluir
+cerca;CHAVE_MF200 | CHAVE_MF300;excluir
+certamente;Stopwords_ISO;excluir
+certeza;Stopwords_ISO;excluir
+cidade;CHAVE_MF200 | CHAVE_MF300;excluir
+cima;Stopwords_ISO;excluir
+cinco;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+coisa;CHAVE_MF300 | Stopwords_ISO;excluir
+com;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+comissao;CHAVE_MF300;excluir
+como;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+comparar;SciELO acadêmica;excluir
+comprido;Stopwords_ISO;excluir
+condicao;SciELO acadêmica;excluir
+conhecido;Stopwords_ISO;excluir
+conselho;Stopwords_ISO;excluir
+considerar;SciELO acadêmica;excluir
+conta;CHAVE_MF300;excluir
+contexto;SciELO acadêmica;excluir
+contos;CHAVE_MF200 | CHAVE_MF300;excluir
+contra;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+contudo;Stopwords_ISO;excluir
+corrente;Stopwords_ISO;excluir
+cuja;Stopwords_ISO;excluir
+cujas;Stopwords_ISO;excluir
+cujo;Stopwords_ISO;excluir
+cujos;Stopwords_ISO;excluir
+cultura;CHAVE_MF200 | CHAVE_MF300;excluir
+custa;Stopwords_ISO;excluir
+da;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+dado;SciELO acadêmica;excluir
+dao;Stopwords_ISO;excluir
+daquela;Stopwords_ISO;excluir
+daquelas;Stopwords_ISO;excluir
+daquele;Stopwords_ISO;excluir
+daqueles;Stopwords_ISO;excluir
+dar;CHAVE_MF300 | Stopwords_ISO;excluir
+das;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+de;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+debaixo;Stopwords_ISO;excluir
+decisao;CHAVE_MF300;excluir
+deficiencia;;preservar
+dela;NLTK | Stopwords_ISO;excluir
+delas;NLTK | Stopwords_ISO;excluir
+dele;NLTK | Stopwords_ISO;excluir
+deles;NLTK | Stopwords_ISO;excluir
+demais;Stopwords_ISO;excluir
+dentro;Stopwords_ISO;excluir
+depois;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+desde;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+desenvolvimento;SciELO acadêmica;excluir
+desligado;Stopwords_ISO;excluir
+dessa;Stopwords_ISO;excluir
+dessas;Stopwords_ISO;excluir
+desse;Stopwords_ISO;excluir
+desses;Stopwords_ISO;excluir
+desta;CHAVE_MF300 | Stopwords_ISO;excluir
+destas;Stopwords_ISO;excluir
+deste;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+destes;Stopwords_ISO;excluir
+determinar;SciELO acadêmica;excluir
+deve;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+devem;Stopwords_ISO;excluir
+devera;Stopwords_ISO;excluir
+dez;Stopwords_ISO;excluir
+dezanove;Stopwords_ISO;excluir
+dezasseis;Stopwords_ISO;excluir
+dezassete;Stopwords_ISO;excluir
+dezoito;Stopwords_ISO;excluir
+dia;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+diante;Stopwords_ISO;excluir
+dias;CHAVE_MF200 | CHAVE_MF300;excluir
+diferenca;SciELO acadêmica;excluir
+diferentes;SciELO acadêmica;excluir
+dinheiro;CHAVE_MF300;excluir
+direita;Stopwords_ISO;excluir
+direito;CHAVE_MF300;excluir
+dispoe;Stopwords_ISO;excluir
+dispoem;Stopwords_ISO;excluir
+disse;CHAVE_MF200 | CHAVE_MF300;excluir
+diversa;Stopwords_ISO;excluir
+diversas;Stopwords_ISO;excluir
+diversos;Stopwords_ISO;excluir
+diz;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+dizem;Stopwords_ISO;excluir
+dizer;CHAVE_MF300 | Stopwords_ISO;excluir
+do;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+dois;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+dos;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+doze;Stopwords_ISO;excluir
+duas;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+durante;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+duvida;Stopwords_ISO;excluir
+e;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+economia;CHAVE_MF200 | CHAVE_MF300;excluir
+efeito;SciELO acadêmica;excluir
+ela;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+elas;NLTK | Stopwords_ISO;excluir
+ele;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+eles;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+em;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+embora;CHAVE_MF300 | Stopwords_ISO;excluir
+empresa;CHAVE_MF200 | CHAVE_MF300;excluir
+empresas;CHAVE_MF200 | CHAVE_MF300;excluir
+encontrar;SciELO acadêmica;excluir
+enquanto;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+entao;CHAVE_MF300 | Stopwords_ISO;excluir
+entre;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+era;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+eram;NLTK | Stopwords_ISO;excluir
+eramos;NLTK | Stopwords_ISO;excluir
+es;Stopwords_ISO;excluir
+essa;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+essas;NLTK | Stopwords_ISO;excluir
+esse;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+esses;NLTK | Stopwords_ISO;excluir
+esta;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+estado;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+estados;CHAVE_MF300;excluir
+estamos;NLTK | Stopwords_ISO;excluir
+estao;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+estar;CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+estara;Stopwords_ISO;excluir
+estas;NLTK | Stopwords_ISO;excluir
+estava;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+estavam;NLTK | Stopwords_ISO;excluir
+estavamos;NLTK | Stopwords_ISO;excluir
+este;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+esteja;NLTK | Stopwords_ISO;excluir
+estejam;NLTK | Stopwords_ISO;excluir
+estejamos;NLTK | Stopwords_ISO;excluir
+estes;NLTK | Stopwords_ISO;excluir
+esteve;NLTK | Stopwords_ISO;excluir
+estive;NLTK | Stopwords_ISO;excluir
+estivemos;NLTK | Stopwords_ISO;excluir
+estiver;NLTK | Stopwords_ISO;excluir
+estivera;NLTK | Stopwords_ISO;excluir
+estiveram;NLTK | Stopwords_ISO;excluir
+estiveramos;NLTK | Stopwords_ISO;excluir
+estiverem;NLTK | Stopwords_ISO;excluir
+estivermos;NLTK | Stopwords_ISO;excluir
+estivesse;NLTK | Stopwords_ISO;excluir
+estivessem;NLTK | Stopwords_ISO;excluir
+estivessemos;NLTK | Stopwords_ISO;excluir
+estiveste;Stopwords_ISO;excluir
+estivestes;Stopwords_ISO;excluir
+estou;NLTK | Stopwords_ISO;excluir
+estudar;SciELO acadêmica;excluir
+estudo;SciELO acadêmica;excluir
+eu;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+eua;CHAVE_MF300;excluir
+exemplo;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+faco;Stopwords_ISO;excluir
+facto;CHAVE_MF300;excluir
+falta;CHAVE_MF300 | Stopwords_ISO;excluir
+fara;Stopwords_ISO;excluir
+fator;SciELO acadêmica;excluir
+favor;Stopwords_ISO;excluir
+faz;CHAVE_MF300 | Stopwords_ISO;excluir
+fazeis;Stopwords_ISO;excluir
+fazem;Stopwords_ISO;excluir
+fazemos;Stopwords_ISO;excluir
+fazer;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+fazes;Stopwords_ISO;excluir
+fazia;Stopwords_ISO;excluir
+fernando;CHAVE_MF300;excluir
+fez;CHAVE_MF300 | Stopwords_ISO;excluir
+filme;CHAVE_MF300;excluir
+fim;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+final;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+foi;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+folha;CHAVE_MF200 | CHAVE_MF300;excluir
+fomos;NLTK | Stopwords_ISO;excluir
+for;NLTK | Stopwords_ISO;excluir
+fora;CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+foram;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+foramos;NLTK | Stopwords_ISO;excluir
+forem;NLTK | Stopwords_ISO;excluir
+forma;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+formos;NLTK | Stopwords_ISO;excluir
+fosse;NLTK | Stopwords_ISO;excluir
+fossem;NLTK | Stopwords_ISO;excluir
+fossemos;NLTK | Stopwords_ISO;excluir
+foste;Stopwords_ISO;excluir
+fostes;Stopwords_ISO;excluir
+frente;CHAVE_MF300;excluir
+fui;NLTK | Stopwords_ISO;excluir
+geral;Stopwords_ISO;excluir
+governo;CHAVE_MF200 | CHAVE_MF300;excluir
+grande;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+grandes;CHAVE_MF300 | Stopwords_ISO;excluir
+grupo;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+guerra;CHAVE_MF300;excluir
+ha;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+haja;NLTK | Stopwords_ISO;excluir
+hajam;NLTK | Stopwords_ISO;excluir
+hajamos;NLTK | Stopwords_ISO;excluir
+hao;NLTK | Stopwords_ISO;excluir
+havemos;NLTK | Stopwords_ISO;excluir
+haver;NLTK;excluir
+havia;Stopwords_ISO;excluir
+hei;NLTK | Stopwords_ISO;excluir
+historia;CHAVE_MF200 | CHAVE_MF300;excluir
+hoje;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+homem;CHAVE_MF300;excluir
+hora;Stopwords_ISO;excluir
+horas;Stopwords_ISO;excluir
+houve;NLTK | Stopwords_ISO;excluir
+houvemos;NLTK | Stopwords_ISO;excluir
+houver;NLTK | Stopwords_ISO;excluir
+houvera;NLTK | Stopwords_ISO;excluir
+houveram;NLTK | Stopwords_ISO;excluir
+houveramos;NLTK | Stopwords_ISO;excluir
+houverao;NLTK | Stopwords_ISO;excluir
+houverei;NLTK | Stopwords_ISO;excluir
+houverem;NLTK | Stopwords_ISO;excluir
+houveremos;NLTK | Stopwords_ISO;excluir
+houveria;NLTK | Stopwords_ISO;excluir
+houveriam;NLTK | Stopwords_ISO;excluir
+houveriamos;NLTK | Stopwords_ISO;excluir
+houvermos;NLTK | Stopwords_ISO;excluir
+houvesse;NLTK | Stopwords_ISO;excluir
+houvessem;NLTK | Stopwords_ISO;excluir
+houvessemos;NLTK | Stopwords_ISO;excluir
+identificar;SciELO acadêmica;excluir
+importante;SciELO acadêmica;excluir
+indicar;SciELO acadêmica;excluir
+informacao;SciELO acadêmica;excluir
+iniciar;Stopwords_ISO;excluir
+inicio;CHAVE_MF300 | Stopwords_ISO;excluir
+internacional;CHAVE_MF300;excluir
+ir;Stopwords_ISO;excluir
+ira;Stopwords_ISO;excluir
+isso;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+ista;Stopwords_ISO;excluir
+iste;Stopwords_ISO;excluir
+isto;CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+ja;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+joao;CHAVE_MF300;excluir
+jogo;CHAVE_MF300;excluir
+jose;CHAVE_MF200 | CHAVE_MF300;excluir
+la;CHAVE_MF300 | Stopwords_ISO;excluir
+lado;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+lei;CHAVE_MF300;excluir
+lhe;CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+lhes;NLTK | Stopwords_ISO;excluir
+ligado;Stopwords_ISO;excluir
+lisboa;CHAVE_MF200 | CHAVE_MF300;excluir
+livro;CHAVE_MF300;excluir
+local;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+logo;Stopwords_ISO;excluir
+longe;Stopwords_ISO;excluir
+lugar;CHAVE_MF300 | Stopwords_ISO;excluir
+maior;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+maioria;CHAVE_MF300 | Stopwords_ISO;excluir
+maiorias;Stopwords_ISO;excluir
+mais;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+mal;Stopwords_ISO;excluir
+mas;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+maximo;Stopwords_ISO;excluir
+me;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+mediante;Stopwords_ISO;excluir
+medio;SciELO acadêmica;excluir
+meio;CHAVE_MF300 | Stopwords_ISO;excluir
+melhor;CHAVE_MF200 | CHAVE_MF300;excluir
+menor;Stopwords_ISO;excluir
+menos;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+mercado;CHAVE_MF200 | CHAVE_MF300;excluir
+mes;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+meses;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+mesma;CHAVE_MF300 | Stopwords_ISO;excluir
+mesmas;Stopwords_ISO;excluir
+mesmo;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+mesmos;Stopwords_ISO;excluir
+metodo;SciELO acadêmica;excluir
+meu;NLTK | Stopwords_ISO;excluir
+meus;NLTK | Stopwords_ISO;excluir
+mil;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+milhoes;CHAVE_MF200 | CHAVE_MF300;excluir
+minha;NLTK | Stopwords_ISO;excluir
+minhas;NLTK | Stopwords_ISO;excluir
+ministerio;CHAVE_MF300;excluir
+ministro;CHAVE_MF200 | CHAVE_MF300;excluir
+modelo;SciELO acadêmica;excluir
+momento;CHAVE_MF300 | Stopwords_ISO;excluir
+mostrar;SciELO acadêmica;excluir
+muito;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+muitos;CHAVE_MF300 | Stopwords_ISO;excluir
+mundo;CHAVE_MF200 | CHAVE_MF300;excluir
+musica;CHAVE_MF300;excluir
+na;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+nacional;CHAVE_MF200 | CHAVE_MF300;excluir
+nada;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+nao;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+naquela;Stopwords_ISO;excluir
+naquelas;Stopwords_ISO;excluir
+naquele;Stopwords_ISO;excluir
+naqueles;Stopwords_ISO;excluir
+nas;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+nem;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+nenhuma;Stopwords_ISO;excluir
+nessa;Stopwords_ISO;excluir
+nessas;Stopwords_ISO;excluir
+nesse;Stopwords_ISO;excluir
+nesses;Stopwords_ISO;excluir
+nesta;Stopwords_ISO;excluir
+nestas;Stopwords_ISO;excluir
+neste;CHAVE_MF300 | Stopwords_ISO;excluir
+nestes;Stopwords_ISO;excluir
+nivel;Stopwords_ISO;excluir
+no;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+noite;CHAVE_MF300 | Stopwords_ISO;excluir
+nome;CHAVE_MF300 | Stopwords_ISO;excluir
+nos;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+nossa;NLTK | Stopwords_ISO;excluir
+nossas;NLTK | Stopwords_ISO;excluir
+nosso;NLTK | Stopwords_ISO;excluir
+nossos;NLTK | Stopwords_ISO;excluir
+nova;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+novas;Stopwords_ISO;excluir
+nove;Stopwords_ISO;excluir
+novo;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+novos;Stopwords_ISO;excluir
+num;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+numa;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+numas;Stopwords_ISO;excluir
+numero;CHAVE_MF300 | Stopwords_ISO;excluir
+nunca;CHAVE_MF300 | Stopwords_ISO;excluir
+nuns;Stopwords_ISO;excluir
+o;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+objetivo;SciELO acadêmica;excluir
+obra;Stopwords_ISO;excluir
+obras;CHAVE_MF300;excluir
+obrigada;Stopwords_ISO;excluir
+obrigado;Stopwords_ISO;excluir
+observar;SciELO acadêmica;excluir
+obter;SciELO acadêmica;excluir
+oitava;Stopwords_ISO;excluir
+oitavo;Stopwords_ISO;excluir
+oito;Stopwords_ISO;excluir
+onde;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+ontem;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+onze;Stopwords_ISO;excluir
+os;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+ou;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+outra;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+outras;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+outro;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+outros;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+pais;CHAVE_MF200 | CHAVE_MF300;excluir
+paises;CHAVE_MF200 | CHAVE_MF300;excluir
+para;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+parece;CHAVE_MF300 | Stopwords_ISO;excluir
+parte;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+partido;CHAVE_MF200 | CHAVE_MF300;excluir
+partir;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+passado;CHAVE_MF200 | CHAVE_MF300;excluir
+paucas;Stopwords_ISO;excluir
+paulo;CHAVE_MF200 | CHAVE_MF300;excluir
+pegar;Stopwords_ISO;excluir
+pela;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+pelas;CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+pelo;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+pelos;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+pequeno;SciELO acadêmica;excluir
+perante;Stopwords_ISO;excluir
+periodo;SciELO acadêmica;excluir
+permitir;SciELO acadêmica;excluir
+perto;Stopwords_ISO;excluir
+pesquisa;SciELO acadêmica;excluir
+pessoas;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+plano;CHAVE_MF300;excluir
+pode;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+podem;CHAVE_MF300 | Stopwords_ISO;excluir
+poder;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+podera;Stopwords_ISO;excluir
+podia;Stopwords_ISO;excluir
+poe;Stopwords_ISO;excluir
+poem;Stopwords_ISO;excluir
+pois;Stopwords_ISO;excluir
+policia;CHAVE_MF300;excluir
+politica;CHAVE_MF200 | CHAVE_MF300;excluir
+ponto;Stopwords_ISO;excluir
+pontos;CHAVE_MF300 | Stopwords_ISO;excluir
+por;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+porque;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+portanto;Stopwords_ISO;excluir
+porto;CHAVE_MF200 | CHAVE_MF300;excluir
+portugal;CHAVE_MF200 | CHAVE_MF300;excluir
+portugues;CHAVE_MF300;excluir
+portuguesa;CHAVE_MF300;excluir
+posicao;Stopwords_ISO;excluir
+possivel;CHAVE_MF300 | Stopwords_ISO;excluir
+possivelmente;Stopwords_ISO;excluir
+posso;Stopwords_ISO;excluir
+pouca;Stopwords_ISO;excluir
+pouco;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+poucos;Stopwords_ISO;excluir
+povo;Stopwords_ISO;excluir
+pratica;SciELO acadêmica;excluir
+precos;CHAVE_MF300;excluir
+presente;SciELO acadêmica;excluir
+presidente;CHAVE_MF200 | CHAVE_MF300;excluir
+primeira;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+primeiras;Stopwords_ISO;excluir
+primeiro;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+primeiros;Stopwords_ISO;excluir
+principal;SciELO acadêmica;excluir
+problema;CHAVE_MF300;excluir
+problemas;CHAVE_MF300;excluir
+processo;CHAVE_MF200 | CHAVE_MF300;excluir
+programa;CHAVE_MF200 | CHAVE_MF300;excluir
+promeiro;Stopwords_ISO;excluir
+propios;Stopwords_ISO;excluir
+propria;Stopwords_ISO;excluir
+proprias;Stopwords_ISO;excluir
+proprio;CHAVE_MF300 | Stopwords_ISO;excluir
+proprios;Stopwords_ISO;excluir
+proxima;Stopwords_ISO;excluir
+proximas;Stopwords_ISO;excluir
+proximo;CHAVE_MF300 | Stopwords_ISO;excluir
+proximos;Stopwords_ISO;excluir
+publico;CHAVE_MF200 | CHAVE_MF300;excluir
+puderam;Stopwords_ISO;excluir
+quais;Stopwords_ISO;excluir
+qual;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+qualidade;SciELO acadêmica;excluir
+qualquer;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+quando;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+quanto;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+quarta;Stopwords_ISO;excluir
+quarto;Stopwords_ISO;excluir
+quase;CHAVE_MF200 | CHAVE_MF300;excluir
+quatro;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+que;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+quem;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+quer;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+quereis;Stopwords_ISO;excluir
+querem;Stopwords_ISO;excluir
+queremas;Stopwords_ISO;excluir
+queres;Stopwords_ISO;excluir
+quero;Stopwords_ISO;excluir
+questao;CHAVE_MF300 | Stopwords_ISO;excluir
+quieto;Stopwords_ISO;excluir
+quinta;Stopwords_ISO;excluir
+quinto;Stopwords_ISO;excluir
+quinze;Stopwords_ISO;excluir
+r;CHAVE_MF200 | CHAVE_MF300;excluir
+real;CHAVE_MF300;excluir
+realizar;SciELO acadêmica;excluir
+regiao;CHAVE_MF300;excluir
+relacao;CHAVE_MF300 | Stopwords_ISO;excluir
+relacionar;SciELO acadêmica;excluir
+reportagem;CHAVE_MF300;excluir
+republica;CHAVE_MF300;excluir
+resultado;SciELO acadêmica;excluir
+resumo;SciELO acadêmica;excluir
+rio;CHAVE_MF200 | CHAVE_MF300;excluir
+sabe;Stopwords_ISO;excluir
+sabem;Stopwords_ISO;excluir
+saber;Stopwords_ISO;excluir
+sao;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+saude;CHAVE_MF300;excluir
+se;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+segunda;CHAVE_MF300 | Stopwords_ISO;excluir
+segundo;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+seguranca;CHAVE_MF300;excluir
+sei;Stopwords_ISO;excluir
+seis;CHAVE_MF300 | Stopwords_ISO;excluir
+seja;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+sejam;NLTK | Stopwords_ISO;excluir
+sejamos;NLTK | Stopwords_ISO;excluir
+sem;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+semana;CHAVE_MF200 | CHAVE_MF300;excluir
+sempre;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+sendo;CHAVE_MF300 | Stopwords_ISO;excluir
+ser;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+sera;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+serao;NLTK | Stopwords_ISO;excluir
+serei;NLTK | Stopwords_ISO;excluir
+seremos;NLTK | Stopwords_ISO;excluir
+seria;CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+seriam;NLTK | Stopwords_ISO;excluir
+seriamos;NLTK | Stopwords_ISO;excluir
+sete;Stopwords_ISO;excluir
+setima;Stopwords_ISO;excluir
+setimo;Stopwords_ISO;excluir
+seu;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+seus;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+sexta;Stopwords_ISO;excluir
+sexto;Stopwords_ISO;excluir
+sido;CHAVE_MF200 | CHAVE_MF300;excluir
+significativo;SciELO acadêmica;excluir
+silva;CHAVE_MF300;excluir
+sim;Stopwords_ISO;excluir
+sistema;CHAVE_MF300 | Stopwords_ISO;excluir
+situacao;CHAVE_MF200 | CHAVE_MF300;excluir
+so;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+sob;Stopwords_ISO;excluir
+sobre;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+social;CHAVE_MF200 | CHAVE_MF300;excluir
+sociedade;CHAVE_MF300;excluir
+sois;Stopwords_ISO;excluir
+somente;Stopwords_ISO;excluir
+somos;NLTK | Stopwords_ISO;excluir
+sou;NLTK | Stopwords_ISO;excluir
+sua;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+suas;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+sul;CHAVE_MF300;excluir
+surdocegueira;;preservar
+tal;CHAVE_MF300 | Stopwords_ISO;excluir
+talvez;Stopwords_ISO;excluir
+tambem;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+tanta;Stopwords_ISO;excluir
+tantas;Stopwords_ISO;excluir
+tanto;Stopwords_ISO;excluir
+tao;CHAVE_MF300 | Stopwords_ISO;excluir
+tarde;Stopwords_ISO;excluir
+te;NLTK | Stopwords_ISO;excluir
+tem;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+temos;NLTK | Stopwords_ISO;excluir
+tempo;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+tendes;Stopwords_ISO;excluir
+tenha;NLTK | Stopwords_ISO;excluir
+tenham;NLTK | Stopwords_ISO;excluir
+tenhamos;NLTK | Stopwords_ISO;excluir
+tenho;NLTK | Stopwords_ISO;excluir
+tens;Stopwords_ISO;excluir
+tentar;Stopwords_ISO;excluir
+tentaram;Stopwords_ISO;excluir
+tente;Stopwords_ISO;excluir
+tentei;Stopwords_ISO;excluir
+ter;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+tera;CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+terao;NLTK | Stopwords_ISO;excluir
+terceira;Stopwords_ISO;excluir
+terceiro;Stopwords_ISO;excluir
+terei;NLTK | Stopwords_ISO;excluir
+teremos;NLTK | Stopwords_ISO;excluir
+teria;NLTK | Stopwords_ISO;excluir
+teriam;NLTK | Stopwords_ISO;excluir
+teriamos;NLTK | Stopwords_ISO;excluir
+teu;NLTK | Stopwords_ISO;excluir
+teus;NLTK | Stopwords_ISO;excluir
+teve;CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+tinha;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+tinham;NLTK | Stopwords_ISO;excluir
+tinhamos;NLTK | Stopwords_ISO;excluir
+tipo;Stopwords_ISO;excluir
+tive;NLTK | Stopwords_ISO;excluir
+tivemos;NLTK | Stopwords_ISO;excluir
+tiver;NLTK | Stopwords_ISO;excluir
+tivera;NLTK | Stopwords_ISO;excluir
+tiveram;NLTK | Stopwords_ISO;excluir
+tiveramos;NLTK | Stopwords_ISO;excluir
+tiverem;NLTK | Stopwords_ISO;excluir
+tivermos;NLTK | Stopwords_ISO;excluir
+tivesse;NLTK | Stopwords_ISO;excluir
+tivessem;NLTK | Stopwords_ISO;excluir
+tivessemos;NLTK | Stopwords_ISO;excluir
+tiveste;Stopwords_ISO;excluir
+tivestes;Stopwords_ISO;excluir
+toda;CHAVE_MF300 | Stopwords_ISO;excluir
+todas;CHAVE_MF300 | Stopwords_ISO;excluir
+todo;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+todos;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+trabalhar;Stopwords_ISO;excluir
+trabalho;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+tratamento;SciELO acadêmica;excluir
+tres;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+treze;Stopwords_ISO;excluir
+tu;NLTK | Stopwords_ISO;excluir
+tua;NLTK | Stopwords_ISO;excluir
+tuas;NLTK | Stopwords_ISO;excluir
+tudo;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+ultimo;CHAVE_MF300 | Stopwords_ISO;excluir
+ultimos;CHAVE_MF300;excluir
+um;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+uma;CHAVE_MF200 | CHAVE_MF300 | NLTK | Stopwords_ISO;excluir
+umas;Stopwords_ISO;excluir
+uns;Stopwords_ISO;excluir
+us;CHAVE_MF200 | CHAVE_MF300;excluir
+usa;Stopwords_ISO;excluir
+usar;Stopwords_ISO;excluir
+uso;SciELO acadêmica;excluir
+utilizar;SciELO acadêmica;excluir
+vai;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+vais;Stopwords_ISO;excluir
+valor;CHAVE_MF300 | Stopwords_ISO;excluir
+vao;CHAVE_MF300 | Stopwords_ISO;excluir
+varios;Stopwords_ISO;excluir
+veja;Stopwords_ISO;excluir
+vem;Stopwords_ISO;excluir
+vens;Stopwords_ISO;excluir
+ver;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+verdade;Stopwords_ISO;excluir
+verdadeiro;Stopwords_ISO;excluir
+vez;CHAVE_MF200 | CHAVE_MF300 | Stopwords_ISO;excluir
+vezes;CHAVE_MF300 | Stopwords_ISO;excluir
+viagem;Stopwords_ISO;excluir
+vida;CHAVE_MF200 | CHAVE_MF300;excluir
+vindo;Stopwords_ISO;excluir
+vinte;Stopwords_ISO;excluir
+visao;;preservar
+voce;NLTK | Stopwords_ISO;excluir
+voces;NLTK | Stopwords_ISO;excluir
+vos;NLTK | Stopwords_ISO;excluir
+vossa;Stopwords_ISO;excluir
+vossas;Stopwords_ISO;excluir
+vosso;Stopwords_ISO;excluir
+vossos;Stopwords_ISO;excluir
+zero;Stopwords_ISO;excluir
+zona;CHAVE_MF300;excluir

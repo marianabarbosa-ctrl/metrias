@@ -1,0 +1,20 @@
+{
+  "CHAVE_MF300": {
+    "fonte": "https://www.linguateca.pt/chave/stopwords/chave.MF300.txt",
+    "sha256": "ebafb39bc61ba58e6aa6dbd3af26c0a61a6ce542ea67264b534f90f7a3c1b90d",
+    "n": 300,
+    "arquivo": "CHAVE_MF300.txt"
+  },
+  "Stopwords_ISO": {
+    "fonte": "https://raw.githubusercontent.com/stopwords-iso/stopwords-pt/master/stopwords-pt.txt",
+    "sha256": "cf89f34dd7474cf1cddf49f4295f4221f25be2ab108d7e59f0bcf17fc5939f92",
+    "n": 560,
+    "arquivo": "Stopwords_ISO.txt"
+  },
+  "NLTK": {
+    "fonte": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/stopwords.zip",
+    "sha256": "6e7b98378c6b728266a83ebf035d927abf16b9e0d815d6204d81d90d896bcc9b",
+    "n": 207,
+    "arquivo": "NLTK.txt"
+  }
+}

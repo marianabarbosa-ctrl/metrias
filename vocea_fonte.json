@@ -1,0 +1,15 @@
+{
+  "modo": "arquivo VOCEA fornecido pelo usuário",
+  "arquivo": "/Users/marianamonteirodesouzabarbosa/Downloads/resultado_ibc_v6/vocea_vocabulario_parcial.csv",
+  "cobertura": "não verificada; depende do arquivo fornecido",
+  "sha256_entrada": "11c1120538864bf1e989ed0e1ffc7d60bbce6dfca145c4cfa276df8d7db4263c",
+  "fonte": "https://periodicos.sbu.unicamp.br/vocabulario/vocab/sobre.php",
+  "api": "https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php",
+  "licenca": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "atribuicao": "Vocabulário Controlado de Educação e Áreas Afins (VOCEA), UNICAMP; adaptação: remoção de traduções em colchetes e preparação de rótulos PT.",
+  "data_processamento": "2026-12-17T22:10:19.827077+00:00",
+  "entradas": 14267,
+  "ids_distintos": 14214,
+  "alternativos": 53,
+  "sha256_csv": "1445100c4d72b437fb7bdf2604128bc85c702faf828062d6e8a4f7fc4a991c1a"
+}
