@@ -1,0 +1,213 @@
+﻿id;ano;titulo;idioma_fonte;idioma_resumo;metodo;pontuacoes;status_ID
+ALT-73e60c9cac11eede813e;2004;O papel da universidade frente às políticas públicas para educação inclusiva;pt;pt;heurística textual;"{""pt"": 35, ""en"": 0, ""es"": 5, ""fr"": 5}";processado
+ALT-200f46e4d2e7ade8a2ea;1996;Recursos didáticos na educação especial;pt;pt;heurística textual;"{""pt"": 13, ""en"": 0, ""es"": 2, ""fr"": 3}";processado
+ALT-88c616f41b0fcc5d553c;2003;O estudo da Geometria;pt;pt;heurística textual;"{""pt"": 24, ""en"": 0, ""es"": 2, ""fr"": 3}";processado
+ALT-f4cce06ffe635602bf34;2014;O Sistema Braille no Brasil;es;;sem resumo;{};sem resumo
+ALT-9fa864734239d88046fb;2015;Uma análise dos recursos didáticos táteis adaptados ao ensino de ciências a alunos com deficiência visual inseridos no ensino fundamental;pt;en;heurística textual;"{""pt"": 2, ""en"": 56, ""es"": 1, ""fr"": 0}";idioma não português
+ALT-3440db2f4e7bd65c3d4d;2007;Educação inclusiva: componente da formação de educadores;pt;pt;heurística textual;"{""pt"": 71, ""en"": 3, ""es"": 9, ""fr"": 5}";processado
+ALT-c9c7401bd5e83c76a9a3;2013;"Subsídios metodológicos na construção de uma ""acessibilidade plena"": a produção da identidade e da subjetividade de pessoas com deficiência";pt;pt;heurística textual;"{""pt"": 24, ""en"": 0, ""es"": 4, ""fr"": 1}";processado
+ALT-823a865376e70d715381;2014;Proposta para o ensino de conteúdo de matemática a estudantes cegos;es;en;heurística textual;"{""pt"": 1, ""en"": 46, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-2fb3277b5ae4e11f92ac;1995;Instituto Benjamin Constant uma história centenária;pt;pt;heurística textual;"{""pt"": 18, ""en"": 0, ""es"": 4, ""fr"": 5}";processado
+ALT-fb81ca8078997fd0d08a;2002;Estimulação precoce: a contribuição da psicomotricidade na intervenção fisioterápica como prevenção de atrasos motores na criança cega congênita nos dois primeiros anos de vida.;pt;pt;heurística textual;"{""pt"": 21, ""en"": 0, ""es"": 5, ""fr"": 3}";processado
+ALT-05b31c74bfc614192872;1996;DOSVOX - um novo acesso dos cegos à cultura e ao trabalho;pt;pt;heurística textual;"{""pt"": 25, ""en"": 1, ""es"": 2, ""fr"": 3}";processado
+ALT-63fc6761c3712b460e81;2006;Estimulação precoce: sua contribuição no desenvolvimento motor e cognitivo da criança cega congênita nos dois primeiros anos de vida;pt;pt;heurística textual;"{""pt"": 34, ""en"": 0, ""es"": 8, ""fr"": 5}";processado
+ALT-cfe8ff81b8a9581f1bbf;2010;Educação inclusiva e deficiência visual: Algumas considerações;pt;pt;heurística textual;"{""pt"": 33, ""en"": 3, ""es"": 3, ""fr"": 4}";processado
+ALT-0a22f6934ab55d5b4984;2012;Buscando a Educação Inclusiva em Geometria;pt;pt;heurística textual;"{""pt"": 68, ""en"": 2, ""es"": 10, ""fr"": 5}";processado
+ALT-5d27ae714fc8d68b044a;2009;Mapas táteis padronizados e acessíveis na web;es;pt;heurística textual;"{""pt"": 46, ""en"": 0, ""es"": 11, ""fr"": 6}";processado
+ALT-69dfeb2f91a766b88865;2014;Instituto Benjamin Constant: 160 anos de inclusão;pt;pt;heurística textual;"{""pt"": 26, ""en"": 1, ""es"": 5, ""fr"": 4}";processado
+ALT-4a353cf8a458fedcc94c;2007;Melhorando habilidades sociais de crianças com deficiência visual: um programa de intervenção para mães;pt;pt;heurística textual;"{""pt"": 59, ""en"": 1, ""es"": 14, ""fr"": 6}";processado
+ALT-8f5b81759d6a8886740e;2009;O legado de Louis Braille;fr;pt;heurística textual;"{""pt"": 32, ""en"": 3, ""es"": 5, ""fr"": 4}";processado
+ALT-da9dd7f8ea4e0476d6c4;2016;Tecnologia assistiva como agenda de inclusão de pessoas com deficiência visual;pt;en;heurística textual;"{""pt"": 2, ""en"": 26, ""es"": 1, ""fr"": 0}";idioma não português
+ALT-056fbefd1f2d0db15724;2014;Ensino de ciências para deficientes visuais: desenvolvimento de modelos didáticos no Instituto Benjamin Constant;pt;en;heurística textual;"{""pt"": 3, ""en"": 42, ""es"": 1, ""fr"": 1}";idioma não português
+ALT-b45406c227873709e935;2005;A percepção dos alunos com deficiência visual acerca das barreiras existentes no ambiente universitário e seu entorno;pt;pt;heurística textual;"{""pt"": 28, ""en"": 2, ""es"": 4, ""fr"": 3}";processado
+ALT-7a1f9dff70ba0185d7dc;2007;Questões acerca da teoria da compensação no campo da deficiência visual;pt;pt;heurística textual;"{""pt"": 45, ""en"": 0, ""es"": 7, ""fr"": 6}";processado
+ALT-62854e8e30dee1f7f9c2;2013;Revelando a deficiência e a eficiência, o ver e o não ver por meio da pesquisa sobre audiodescrição;pt;pt;heurística textual;"{""pt"": 43, ""en"": 1, ""es"": 6, ""fr"": 4}";processado
+686;1995;Educação visual: atuação na pré-escola;pt;pt;heurística textual;"{""pt"": 40, ""en"": 1, ""es"": 2, ""fr"": 3}";processado
+ALT-b690da757f85c7a9f037;2009;Inclusão do aluno com baixa visão na rede regular de ensino: a que custo?;pt;pt;heurística textual;"{""pt"": 49, ""en"": 1, ""es"": 8, ""fr"": 6}";processado
+ALT-36730152322314ba18c3;2008;Representações sociais de professores sobre a inclusão de alunos com deficiências em turmas regulares;pt;pt;heurística textual;"{""pt"": 48, ""en"": 0, ""es"": 6, ""fr"": 5}";processado
+ALT-d4771bcf9e05d33c39d4;2014;Imagem tátil tridimensional para o acesso de crianças cegas congênitas ao potencial comunicativo de imagens gráficas;pt;en;heurística textual;"{""pt"": 6, ""en"": 31, ""es"": 1, ""fr"": 2}";idioma não português
+ALT-913d50be8a6b393c068f;2003;Educação, cidadania e exclusão à luz da educação especial - retrato da teoria e da vivência;pt;pt;heurística textual;"{""pt"": 32, ""en"": 0, ""es"": 3, ""fr"": 2}";processado
+ALT-66a17588cf064c06bfea;2006;Ver e não ver: sobre o corpo como suporte da percepção entre jovens deficientes visuais;pt;pt;heurística textual;"{""pt"": 51, ""en"": 0, ""es"": 13, ""fr"": 5}";processado
+ALT-6b720245b86e0fb7ddc5;2008;Análise comparativa da brincadeira simbólica de crianças cegas congênitas e de visão normal;pt;pt;heurística textual;"{""pt"": 77, ""en"": 5, ""es"": 9, ""fr"": 6}";processado
+ALT-43c445ff5222e3eb70f5;2012;Matemática e a deficiência visual: atividades desenvolvidas com o material dourado;pt;pt;heurística textual;"{""pt"": 57, ""en"": 4, ""es"": 9, ""fr"": 6}";processado
+ALT-0104f8e3e93c58b2e2ed;1999;O cego, o espaço, o corpo e o movimento: uma questão de orientação e mobilidade;pt;pt;heurística textual;"{""pt"": 8, ""en"": 0, ""es"": 2, ""fr"": 2}";processado
+ALT-f0d717d794b8b7c8fa32;2021;As especificidades do ensino e da aprendizagem da leitura por meio do Sistema Braille na alfabetização de alunos cegos;pt;es;heurística textual;"{""pt"": 9, ""en"": 1, ""es"": 43, ""fr"": 10}";idioma não português
+ALT-a52549c0c205dbb03481;2013;Autoestima a partir do caminhar: orientação e mobilidade da pessoa com deficiência visual;pt;pt;heurística textual;"{""pt"": 62, ""en"": 6, ""es"": 9, ""fr"": 6}";processado
+ALT-2b2325d099d678980376;2012;Aplicabilidade do grupo focal com pessoas cegas;pt;pt;heurística textual;"{""pt"": 55, ""en"": 1, ""es"": 8, ""fr"": 6}";processado
+ALT-f29673fdff5a81ae8ea0;2009;Atendimento de terapia ocupacional em serviço de visão subnormal: caracterização dos usuários;pt;pt;heurística textual;"{""pt"": 46, ""en"": 1, ""es"": 1, ""fr"": 3}";processado
+659;1996;Assistência fisioterápica à criança portadora de cegueira congênita;pt;pt;heurística textual;"{""pt"": 15, ""en"": 0, ""es"": 1, ""fr"": 2}";processado
+ALT-20ad4faeb2192d48cd10;2000;Problemas das crianças portadoras de deficiência visual congênita na construção da realidade;pt;pt;heurística textual;"{""pt"": 24, ""en"": 1, ""es"": 1, ""fr"": 4}";processado
+ALT-abfb1f93500d25e50ad7;2006;Facilidades e dificuldades econtradas pelos professores que lecionam para alunos com deficiência visual em Universidades regulares;pt;pt;heurística textual;"{""pt"": 42, ""en"": 1, ""es"": 8, ""fr"": 4}";processado
+ALT-4b92a22ff77629d46a2c;2021;A educação de pessoas com deficiência visual em tempos de Covid-19;pt;pt;heurística textual;"{""pt"": 61, ""en"": 5, ""es"": 6, ""fr"": 4}";processado
+797;2021;Aprendizagens dos alunos com deficiência visual e o atendimento educacional especializado - AEE;pt;en;heurística textual;"{""pt"": 9, ""en"": 51, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-8ab1c9b23b5bd1d3142e;2016;Tecnologias assistivas e empregabilidade da pessoa com deficiência visual;pt;en;heurística textual;"{""pt"": 3, ""en"": 27, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-9e738fa2458de592eaf7;2014;Matemática inclusiva em ação: um estudo de caso de deficiência visual na Educação Básica;pt;en;heurística textual;"{""pt"": 2, ""en"": 44, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-d2e256a2d79907e6b19b;2014;O processo de adaptação de livros didáticos e paradidáticos na inclusão de alunos cegos em escolas especiais e inclusivas;pt;pt;heurística textual;"{""pt"": 33, ""en"": 1, ""es"": 2, ""fr"": 3}";processado
+ALT-f21cbe1ffc068fb45ba0;2009;O Instituto Benjamin Constant e o Sistema Braille;es;pt;heurística textual;"{""pt"": 68, ""en"": 1, ""es"": 14, ""fr"": 6}";processado
+ALT-57ac92b2b8e8d9d4f357;2014;O Sistema Braille 200 anos depois: apontamentos sobre sua longevidade na cultura;pt;pt;heurística textual;"{""pt"": 20, ""en"": 0, ""es"": 1, ""fr"": 2}";processado
+ALT-348d306f50d413044f24;1999;“Educação para todos – saúde para todos”: a urgência da adoção de um paradigma multidisciplinar nas políticas públicas de atenção a pessoas portadoras de deficiências;pt;pt;heurística textual;"{""pt"": 45, ""en"": 1, ""es"": 11, ""fr"": 6}";processado
+ALT-edcc3320ae5bb04e7a11;2002;A importância dos pais na educação segundo a percepção de universitários deficientes visuais;pt;pt;heurística textual;"{""pt"": 41, ""en"": 2, ""es"": 3, ""fr"": 6}";processado
+ALT-fd7dfe524cd66b1bd923;2012;Políticas públicas, espaços e lugares: as questões de pertencimento de deficientes visuais à educação superior.;pt;pt;heurística textual;"{""pt"": 52, ""en"": 5, ""es"": 10, ""fr"": 6}";processado
+ALT-8112db3ae640b60298ae;2016;A brincadeira de faz de conta e sua influência no processo de alfabetização de crianças cegas;pt;en;heurística textual;"{""pt"": 4, ""en"": 29, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-547596b00c3e11aedd8a;1999;Benefícios da Orientação e Mobilidade – estudo intercultural entre Brasil e Portugal;pt;pt;heurística textual;"{""pt"": 29, ""en"": 1, ""es"": 3, ""fr"": 3}";processado
+786;2020;A cartografia tátil e os cadernos do aluno: possibilidades e desafios para o ensino de Geografia na rede pública de São Paulo;pt;pt;heurística textual;"{""pt"": 78, ""en"": 2, ""es"": 9, ""fr"": 5}";processado
+ALT-6ce10697126074c790d6;2005;A experiência com a cegueira;pt;pt;heurística textual;"{""pt"": 31, ""en"": 1, ""es"": 4, ""fr"": 4}";processado
+ALT-4f146f55739951996fb6;2007;A concepção dos professores do Ensino Regular sobre a inclusão de alunos cegos;pt;pt;heurística textual;"{""pt"": 61, ""en"": 2, ""es"": 5, ""fr"": 6}";processado
+ALT-1f18452899ee1badfb22;2003;Acessibilidade: as pessoas cegas no itinerário da cidadania;pt;pt;heurística textual;"{""pt"": 28, ""en"": 1, ""es"": 2, ""fr"": 3}";processado
+ALT-a98aeb2fdc937da8babd;2019;A pedagogia multissensorial com crianças cegas ou com baixa visão;pt;en;heurística textual;"{""pt"": 1, ""en"": 36, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-e26471138ebfc2651ae5;2016;Microscopia óptica e eletrônica para deficientes visuais;pt;pt;heurística textual;"{""pt"": 18, ""en"": 0, ""es"": 2, ""fr"": 4}";processado
+ALT-963f3e4428c5402d4dd9;2013;Orientação e mobilidade da pessoa com cegueira adquirida: os benefícios do meio aquático como facilitador da aprendizagem;pt;pt;heurística textual;"{""pt"": 68, ""en"": 2, ""es"": 10, ""fr"": 6}";processado
+401;2012;Museu através do toque: a inclusão social da pessoa com deficiência visual;pt;pt;heurística textual;"{""pt"": 66, ""en"": 3, ""es"": 17, ""fr"": 6}";processado
+ALT-cd99435236207878e55c;2013;Deficiência visual: desafios para o ensino da geografia em sala de aula;pt;pt;heurística textual;"{""pt"": 60, ""en"": 2, ""es"": 7, ""fr"": 4}";processado
+ALT-f23a7ca9f4e1e93f85a7;2015;Educação alimentar e nutricional como instrumento de promoção da autonomia e inclusão social de pessoas cegas;pt;en;heurística textual;"{""pt"": 2, ""en"": 39, ""es"": 0, ""fr"": 2}";idioma não português
+ALT-5b2934c654b9ec5d897e;2016;As Tecnologias da Informação e Comunicação como recurso de inclusão do aluno com deficiência visual;pt;en;heurística textual;"{""pt"": 3, ""en"": 21, ""es"": 0, ""fr"": 1}";idioma não português
+ALT-dca8391e77d45820a78e;2003;Gestos não-verbais espontâneos e canais de expressão emocional voluntária em deficientes visuais;pt;pt;heurística textual;"{""pt"": 28, ""en"": 1, ""es"": 2, ""fr"": 4}";processado
+ALT-2fa970d5b1fdbef5de15;2017;Observação da revisão de gráficos e tabelas de Estatística adaptados em livros didáticos de Matemática em Braille produzidos pelo Instituto Benjamin Constant;pt;en;heurística textual;"{""pt"": 3, ""en"": 47, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-03e41ac944217fe3857c;2017;Ensino de Química para alunos com deficiência visual: estudos sobre a formação de modelos mentais de compostos orgânicos;pt;en;heurística textual;"{""pt"": 2, ""en"": 41, ""es"": 0, ""fr"": 2}";idioma não português
+ALT-e24e6a24d3b29ed86091;1996;A importância da atividade diária na educação e na reabilitação de deficientes visuais;pt;pt;heurística textual;"{""pt"": 21, ""en"": 0, ""es"": 5, ""fr"": 6}";processado
+ALT-ba07bc5c3de9be065150;2002;Dança e movimento: um significado para a pessoa portadora de deficiência visual;pt;pt;heurística textual;"{""pt"": 41, ""en"": 1, ""es"": 6, ""fr"": 6}";processado
+ALT-2097b9c8a1b464882e88;2004;Projeto Drummath - uma perspectiva walloniana no ensino da matemática para deficiente visual através de sons e ritmos;pt;pt;heurística textual;"{""pt"": 39, ""en"": 1, ""es"": 5, ""fr"": 4}";processado
+ALT-dea7f281a59f96f26907;2004;Efeitos de um programa de intervenção precoce aplicado a uma criança cega para desenvolver suas aquisições básicas de motricidade, linguagem, competência social e cognição;pt;pt;heurística textual;"{""pt"": 36, ""en"": 1, ""es"": 5, ""fr"": 5}";processado
+ALT-bb4b67f5b539e881d3ab;2004;Quando a cegueira guia o olhar: notas sobre as práticas educacionais inclusivas;pt;pt;heurística textual;"{""pt"": 41, ""en"": 1, ""es"": 2, ""fr"": 3}";processado
+ALT-a1214c3fc09285328d9b;2004;A expressão corporal e o deficiente;pt;pt;heurística textual;"{""pt"": 20, ""en"": 2, ""es"": 4, ""fr"": 3}";processado
+ALT-2bfcf7fb66aaad41e587;2008;Dança como recurso terapêutico ocupacional junto a crianças com deficiências visual;pt;pt;heurística textual;"{""pt"": 61, ""en"": 3, ""es"": 9, ""fr"": 6}";processado
+432;2009;Sistema Braille como patrimônio imaterial: uma proposta;pt;pt;heurística textual;"{""pt"": 33, ""en"": 0, ""es"": 5, ""fr"": 2}";processado
+ALT-0999946ac205935bde32;2016;Horizontes da Educação Matemática Inclusiva envolvendo cegos: mapeando teses e dissertações;pt;en;heurística textual;"{""pt"": 5, ""en"": 33, ""es"": 0, ""fr"": 2}";idioma não português
+ALT-20ddbd384ff35ce3f75c;2014;Sistema Braille: aprendizagem, uso e ensino;pt;pt;heurística textual;"{""pt"": 32, ""en"": 0, ""es"": 5, ""fr"": 4}";processado
+348;2014;Análise comparativa da acessibilidade para cegos: contextos culturais;pt;en;heurística textual;"{""pt"": 0, ""en"": 30, ""es"": 0, ""fr"": 2}";idioma não português
+ALT-05692c785dc1754f594d;2015;Áudio-descrição na escola: uma proposta pedagógica inclusiva de acessibilidade cultural;pt;en;heurística textual;"{""pt"": 3, ""en"": 51, ""es"": 0, ""fr"": 2}";idioma não português
+ALT-44ca90bedc07c13e12aa;2014;Um olhar sobre a história da educação do deficiente visual no município de Piracicaba/SP;pt;en;heurística textual;"{""pt"": 0, ""en"": 23, ""es"": 0, ""fr"": 3}";idioma não português
+ALT-e529736c8bfe331b6aa1;2016;Estratégias de sucesso para a inclusão escolar de alunos com deficiência visual em aulas de Educação Física;pt;pt;heurística textual;"{""pt"": 63, ""en"": 6, ""es"": 7, ""fr"": 6}";processado
+ALT-d540f8ec972002385612;2008;Como pensar o handicap: as representações sociais da cegueira e as dificuldades de inclusão das pessoas cegas na sociedade francesa;pt;pt;heurística textual;"{""pt"": 65, ""en"": 3, ""es"": 8, ""fr"": 5}";processado
+703;2020;Braille, quanto mais precoce melhor;pt;en;heurística textual;"{""pt"": 3, ""en"": 38, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-e43c611784eb23bf1467;2020;Análises e discussões acerca do uso de um material didático táctil para o ensino do tema padrões de herança a estudantes com deficiência visual;pt;en;heurística textual;"{""pt"": 0, ""en"": 31, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-285a2b7421cba38ef26d;2006;Biblioteca Louis Braille: os olhos para aquele que não vê;pt;pt;heurística textual;"{""pt"": 32, ""en"": 3, ""es"": 3, ""fr"": 4}";processado
+ALT-ad299c154908b071660f;2005;Um laboratório de educação a distância para pessoas com necessidades especiais (IBC-LED);pt;pt;heurística textual;"{""pt"": 52, ""en"": 3, ""es"": 6, ""fr"": 6}";processado
+ALT-81a98438bac55acc3c08;2005;Projeto oficina de cerâmica para reabilitação de portadores de deficiência visual do Instituto Benjamin Constant;pt;pt;heurística textual;"{""pt"": 15, ""en"": 1, ""es"": 4, ""fr"": 2}";processado
+522;2004;Como formar professores para uma educação inclusiva;pt;pt;heurística textual;"{""pt"": 43, ""en"": 0, ""es"": 7, ""fr"": 6}";processado
+ALT-6faef7cabf581fdb9c05;2010;Avaliação da acessibilidade nas escolas de Silva Jardim - RJ;pt;pt;heurística textual;"{""pt"": 47, ""en"": 3, ""es"": 9, ""fr"": 4}";processado
+ALT-df6046c61e2fc1ff519a;1998;Iluminando os caminhos da pré-escola;pt;pt;"metadado PT; heurística inconclusiva (revisar)";"{""pt"": 4, ""en"": 0, ""es"": 1, ""fr"": 1}";"processado; idioma a revisar"
+ALT-c8366536e84ce0a20bb7;2001;Evgen Bavcar: um olhar além do visível;pt;pt;heurística textual;"{""pt"": 42, ""en"": 0, ""es"": 5, ""fr"": 6}";processado
+ALT-8cde3807a69ee46b5ea4;2016;A tecnologia assistiva para promoção da aprendizagem e inclusão social do aluno com deficiência;pt;pt;heurística textual;"{""pt"": 71, ""en"": 3, ""es"": 6, ""fr"": 4}";processado
+ALT-5fbb9984a46297c23d66;2016;Tecnologia assistiva e educação híbrida: possibilidades de inclusão;pt;en;heurística textual;"{""pt"": 0, ""en"": 39, ""es"": 0, ""fr"": 4}";idioma não português
+ALT-f3aaf9700d0178fcd6e1;2012;Inserção de disciplinas de braille na grade curricular do Ensino Fundamental da educação Básica;pt;pt;heurística textual;"{""pt"": 70, ""en"": 1, ""es"": 17, ""fr"": 6}";processado
+322;2015;Mosaico no tempo: uma inter-ação entre corpo, cegueira e baixa visão;pt;;sem resumo;{};sem resumo
+ALT-2468a5afd22c8234ebff;2015;A roda como método de aprendizado do movimento com pessoas com deficiência visual: o papel dos relatos de campo na pesquisa-intervenção;pt;en;heurística textual;"{""pt"": 0, ""en"": 28, ""es"": 1, ""fr"": 0}";idioma não português
+ALT-b3064d9a8736ac43a157;2014;O ensino de matemática para pessoas com deficiência visual no Brasil: um estudo bibliográfico;pt;en;heurística textual;"{""pt"": 0, ""en"": 36, ""es"": 2, ""fr"": 2}";idioma não português
+ALT-ca16657ecfa75b8ae2d0;2015;Um estudo sobre a compatibilidade do aplicativo musical GarageBand com o VoiceOver;pt;en;heurística textual;"{""pt"": 0, ""en"": 31, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-9ff7f4aa1b46d6e0cd3a;2008;Em busca da expressividade: o teatro e o deficiente visual;pt;pt;heurística textual;"{""pt"": 36, ""en"": 0, ""es"": 7, ""fr"": 5}";processado
+ALT-0c45750dfed1c7a0e064;2008;Redirecionamento visuotátil da atenção em pessoas com deficiência visual tardia;pt;pt;heurística textual;"{""pt"": 56, ""en"": 4, ""es"": 5, ""fr"": 4}";processado
+ALT-243799a07dbdfe1605a6;2016;Pistas para o ensino da língua escrita em Braille: análise de erros presentes na produção textual;pt;en;heurística textual;"{""pt"": 2, ""en"": 44, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-5e8c298af9ec3070ffce;2009;Sociedade pós-moderna, imagem corporal e deficiente visual: algumas considerações;pt;pt;heurística textual;"{""pt"": 72, ""en"": 4, ""es"": 15, ""fr"": 6}";processado
+ALT-5328248bb1cf8b2e5f9b;2009;Louis Braille - um benfeitor da humanidade;pt;pt;heurística textual;"{""pt"": 23, ""en"": 0, ""es"": 1, ""fr"": 4}";processado
+ALT-f09bdd37c8f00503c731;2009;A Matemática por trás da orientação e mobilidade;pt;pt;heurística textual;"{""pt"": 31, ""en"": 1, ""es"": 5, ""fr"": 5}";processado
+ALT-8c31215caa7661709d84;2015;Uma perspectiva sobre a inclusão de cegos: considerações de uma professora de matemática;pt;en;heurística textual;"{""pt"": 3, ""en"": 32, ""es"": 0, ""fr"": 1}";idioma não português
+ALT-07f477049b123115c95e;2013;Aspectos gerais e possibilidades educacionais na surdocegueira;pt;pt;heurística textual;"{""pt"": 34, ""en"": 2, ""es"": 5, ""fr"": 4}";processado
+ALT-ede83a345a827c6d24d3;2004;Contando a história do IBC através de alguns de seus regimentos;pt;pt;heurística textual;"{""pt"": 42, ""en"": 0, ""es"": 4, ""fr"": 6}";processado
+ALT-63e0b22ae1292335273f;2005;O museu como instituição-memória;pt;pt;heurística textual;"{""pt"": 28, ""en"": 0, ""es"": 2, ""fr"": 2}";processado
+ALT-640f266e6f413b93284e;2004;Cegueira e metáfora;hu;pt;heurística textual;"{""pt"": 13, ""en"": 1, ""es"": 3, ""fr"": 4}";processado
+ALT-e8c180b4820056dc2f69;2004;A cegueira, o Braille e o jornalismo: furos de uma reportagem;pt;pt;heurística textual;"{""pt"": 21, ""en"": 0, ""es"": 8, ""fr"": 4}";processado
+ALT-14a8c80f6a1320ed615b;1999;A pessoa deficiente visual: revelações sobre a atividade motora;pt;pt;heurística textual;"{""pt"": 49, ""en"": 3, ""es"": 13, ""fr"": 6}";processado
+ALT-fe50ffff35885f1c3419;2017;Comunicação alternativa tátil para crianças com deficiência múltipla sensorial;pt;en;heurística textual;"{""pt"": 3, ""en"": 40, ""es"": 0, ""fr"": 1}";idioma não português
+ALT-b4f60bb757846f31b2ab;2000;O que vê a cegueira;pt;pt;heurística textual;"{""pt"": 15, ""en"": 0, ""es"": 3, ""fr"": 4}";processado
+ALT-5e956a1d0669bbd8c02e;2001;A luz e o cego;pl;pt;heurística textual;"{""pt"": 22, ""en"": 0, ""es"": 7, ""fr"": 5}";processado
+ALT-3a6f19db1651d1531962;2019;A inclusão de um aluno cego nas aulas de Geografia dos anos finais do Ensino Fundamental, no município de Nova Iguaçu;pt;en;heurística textual;"{""pt"": 3, ""en"": 39, ""es"": 0, ""fr"": 1}";idioma não português
+ALT-25a99d56c6f5d8cb3baa;2003;Mauro Montagna: mapeando uma vida de sucesso;pt;pt;heurística textual;"{""pt"": 13, ""en"": 0, ""es"": 1, ""fr"": 1}";processado
+ALT-e248c535456e89f97110;2020;Adaptação de tecnologias de apoio em crianças com baixa visão na Sala de Recursos Multifuncional: estudo de caso;pt;en;heurística textual;"{""pt"": 1, ""en"": 36, ""es"": 3, ""fr"": 0}";idioma não português
+ALT-7dbe1e4a8ba227f5666b;2020;Construtor de Gráficos: uma proposta para autonomia na construção e interpretação de gráficos por alunos cegos;pt;en;heurística textual;"{""pt"": 4, ""en"": 44, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-b4e10f39a26df4b014ab;2020;Do macroscópico ao microscópico: uma proposta de confecção e aplicação de um modelo tátil para o ensino de histologia a estudantes com deficiência visual;pt;en;heurística textual;"{""pt"": 6, ""en"": 50, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-4848ab229f6dd77f6ce1;2020;Perfil dos estudantes com deficiência visual pelo Censo Escolar — Brasil, 2008-2015;pt;en;heurística textual;"{""pt"": 0, ""en"": 36, ""es"": 0, ""fr"": 3}";idioma não português
+ALT-f41329cc0655e7a6a369;2020;Prática docente e ensino de Biologia: quais os desafios à inclusão de estudantes cegos?;pt;pt;heurística textual;"{""pt"": 74, ""en"": 3, ""es"": 10, ""fr"": 5}";processado
+ALT-94e202b47cda89cafc26;2014;Vantagens e desvantagens na mobilidade da pessoa cega com cão-guia;pt;en;heurística textual;"{""pt"": 2, ""en"": 34, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-55094ccce0437bbf4b32;2007;A motricidade humana como facilitador na aquisição de leitura e escrita do sistema braille;pt;pt;heurística textual;"{""pt"": 60, ""en"": 3, ""es"": 9, ""fr"": 5}";processado
+ALT-061cd9dfc5890d76435f;2014;Informação e inclusão acadêmica: um estudo sobre as necessidades socioinformacionais dos universitários cegos e com baixa visão do campus I da UFPB;pt;en;heurística textual;"{""pt"": 3, ""en"": 38, ""es"": 2, ""fr"": 0}";idioma não português
+ALT-e7b3e6178d10a8f7a490;2014;Novos livros multissensoriais para crianças deficientes visuais;pt;en;heurística textual;"{""pt"": 1, ""en"": 41, ""es"": 0, ""fr"": 2}";idioma não português
+ALT-a254f30837bc3ac2118e;2008;O aprendizado da escrita em braille: estabelecendo limites entre as palavras;pt;pt;heurística textual;"{""pt"": 66, ""en"": 2, ""es"": 9, ""fr"": 6}";processado
+ALT-b524ca9e2feacb4f823c;2008;Crianças com surdocegueira congênita atendidas em um centro referência de Salvador-BA: sete casos;pt;pt;heurística textual;"{""pt"": 72, ""en"": 4, ""es"": 13, ""fr"": 6}";processado
+ALT-7fea0ffc5411e1e5dc0a;2008;Locomoção e orientação espacial como fatores de inclusão de pessoas cegas na escola e no trabalho;pt;pt;heurística textual;"{""pt"": 59, ""en"": 4, ""es"": 11, ""fr"": 6}";processado
+ALT-69d5e6719395d6800f9c;2014;Louis Braille na história de todos nós;pt;pt;heurística textual;"{""pt"": 42, ""en"": 1, ""es"": 5, ""fr"": 6}";processado
+ALT-b61136ecb126ac28ae70;1999;A fundamentação civil-constitucional dos direitos dos deficientes;pt;pt;heurística textual;"{""pt"": 33, ""en"": 1, ""es"": 1, ""fr"": 4}";processado
+ALT-86ae410670a8c8aebb61;1999;Intervenção pedagógica numa criança portadora de deficiência mental associada à deficiência visual embasada na teoria das emoções de Henri Wallon;pt;pt;heurística textual;"{""pt"": 67, ""en"": 4, ""es"": 8, ""fr"": 6}";processado
+ALT-0ffa88fe0d2257230b3e;1997;Ampliadores de tela de computador: uma visão geral;pt;pt;heurística textual;"{""pt"": 19, ""en"": 0, ""es"": 3, ""fr"": 3}";processado
+ALT-4cdc5f8d17f04c9a66f6;2016;O Instituto Benjamin Constant como instituição disseminadora de pesquisa científica na área da deficiência visual;pt;en;heurística textual;"{""pt"": 3, ""en"": 36, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-b49d19592b8e755fc734;2016;Surdocegueira adquirida: o impacto dessa condição nas relações sociais do sujeito;pt;en;heurística textual;"{""pt"": 1, ""en"": 34, ""es"": 0, ""fr"": 0}";idioma não português
+370;2013;A abordagem CTSA como possibilidade de ensino de ciências naturais e desenvolvimentos de habilidades autonomia da pessoa com surdocegueir a;pt;pt;heurística textual;"{""pt"": 49, ""en"": 1, ""es"": 8, ""fr"": 6}";processado
+ALT-93a321e3093e54f72199;2013;A contribuição da natação para a saúde e a qualidade de vida de indivíduos com deficiência visual;pt;pt;heurística textual;"{""pt"": 60, ""en"": 6, ""es"": 10, ""fr"": 6}";processado
+ALT-0cf9f831beaa9dd2c3d9;2004;Recorte histórico: do Imperial Instituto dos Meninos Cegos ao Instituto Benjamin Constant;pt;pt;heurística textual;"{""pt"": 54, ""en"": 3, ""es"": 9, ""fr"": 6}";processado
+ALT-705969861b2f5d7016a3;2013;Estagiários como mediadores na inclusão em educação;pt;pt;heurística textual;"{""pt"": 49, ""en"": 1, ""es"": 5, ""fr"": 4}";processado
+ALT-014670623b654b584f6c;2006;Avaliação de periódico científico na área de educação especial: aspectos formais da revista Benjamin Constant;pt;pt;heurística textual;"{""pt"": 38, ""en"": 1, ""es"": 8, ""fr"": 5}";processado
+ALT-b5d9626406781cc668ee;2013;Atendimento educacional aos alunos com deficiência visual na Ufac;pt;pt;heurística textual;"{""pt"": 73, ""en"": 2, ""es"": 10, ""fr"": 6}";processado
+ALT-7504a451f7e63adb60bb;2016;Formação dos licenciandos para o trabalho com alunos cegos ou com baixa visão: um estudo desenvolvido na Universidade Federal de São Carlos;pt;en;heurística textual;"{""pt"": 3, ""en"": 38, ""es"": 2, ""fr"": 2}";idioma não português
+ALT-4f42f14e08d493427fa8;2015;Cantando, brincando e aprendendo: a importância das músicas e histórias infantis para o aprendizado de conceitos por crianças cegas;pt;en;heurística textual;"{""pt"": 1, ""en"": 21, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-0c379d5551189b02fc5d;2016;Possibilidades do KitFis como recurso para promover o ensino de Física para estudantes cegos;pt;en;heurística textual;"{""pt"": 2, ""en"": 33, ""es"": 0, ""fr"": 1}";idioma não português
+ALT-2479c6600ed49a7e0e0e;2013;A acessibilidade como campo de pesquisa: um panorama e os desafios investigativos no século XXI;pt;pt;heurística textual;"{""pt"": 27, ""en"": 0, ""es"": 4, ""fr"": 3}";processado
+ALT-9c7b7a1c22bf7690eabd;2015;"Representações sociais no discurso da ""inclusão"" de alunos com deficiência visual";pt;en;heurística textual;"{""pt"": 1, ""en"": 39, ""es"": 0, ""fr"": 3}";idioma não português
+517;2004;GeuMETRIA = EU + GEOMETRIA: Ensinando (noções de) Geometria Plana Através da Orientação e Mobilidade;pt;pt;heurística textual;"{""pt"": 14, ""en"": 0, ""es"": 4, ""fr"": 3}";processado
+ALT-10f7fe1b4b5739134568;2016;Argumentação e prova em matemática: análise de um estudo realizado com alunos cegos;pt;en;heurística textual;"{""pt"": 2, ""en"": 33, ""es"": 0, ""fr"": 0}";idioma não português
+810;2021;Educação matemática inclusiva e a surdocegueira;pt;en;heurística textual;"{""pt"": 12, ""en"": 53, ""es"": 0, ""fr"": 6}";idioma não português
+ALT-b35d2a4f4c991ad227c1;2005;A construção do sujeito pelo outro: notas sobre a linguagem, o discurso e a palavra na cegueira;pt;pt;heurística textual;"{""pt"": 40, ""en"": 2, ""es"": 6, ""fr"": 6}";processado
+ALT-ddec8e46608babefdac7;2019;O estudante com deficiência visual no Ensino Superior e a aprendizagem ativa: uma questão de acessibilidade;pt;en;heurística textual;"{""pt"": 4, ""en"": 46, ""es"": 0, ""fr"": 2}";idioma não português
+ALT-672f04ad02e4787d19ff;2019;Como fazer sentido(s): uma análise da audiodescrição da adaptação fílmica de “Entrevista”, de Rubem Fonseca;pt;en;heurística textual;"{""pt"": 1, ""en"": 35, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-217b39dba27fbd7683e7;2020;Alunos com deficiência visual em sala de aula: vou te contar o que estamos fazendo!;pt;en;heurística textual;"{""pt"": 2, ""en"": 37, ""es"": 0, ""fr"": 1}";idioma não português
+ALT-9ba9630bcb4f427bff9a;1996;O sujeito - construtor da educação especial;pt;pt;heurística textual;"{""pt"": 36, ""en"": 1, ""es"": 8, ""fr"": 5}";processado
+ALT-6ef2c59870f8331236d1;2016;Avaliação do autoconceito e da locomoção em crianças e adolescentes cegos por meio do jogo de orientação: “caça ao tesouro”;pt;pt;heurística textual;"{""pt"": 78, ""en"": 4, ""es"": 17, ""fr"": 6}";processado
+ALT-f704b018b3e818669fc6;2020;Aspectos da subjetividade de um aluno com deficiência visual;pt;en;heurística textual;"{""pt"": 0, ""en"": 48, ""es"": 2, ""fr"": 0}";idioma não português
+716;2020;A intervenção fonoaudiológica na surdocegueira: estudo de caso;pt;en;heurística textual;"{""pt"": 3, ""en"": 53, ""es"": 1, ""fr"": 1}";idioma não português
+ALT-c8c6a6d6124378e7ea8a;2016;Escola virtual José Álvares de Azevedo. A informação, a cultura e o conhecimento difundidos e socializados em nome da cidadania: um serviço da associação dos ex-alunos do Instituto Benjamin Constant;pt;pt;heurística textual;"{""pt"": 13, ""en"": 0, ""es"": 4, ""fr"": 1}";processado
+ALT-7db000db916c70e50e47;2002;Eficiência e alteridade;pt;pt;"metadado PT; heurística inconclusiva (revisar)";"{""pt"": 9, ""en"": 0, ""es"": 3, ""fr"": 1}";"processado; idioma a revisar"
+ALT-8ebba567162136fac298;2015;Validação de material em relevo para auxiliar o processo ensino-aprendizagem de diagramas na área computacional para alunos com deficiência visual;pt;en;heurística textual;"{""pt"": 0, ""en"": 38, ""es"": 0, ""fr"": 3}";idioma não português
+ALT-d211cd8eed6796f01e69;2015;A importância da mediação familiar para o processo de inclusão da criança com deficiência visual: um estudo de caso;pt;en;heurística textual;"{""pt"": 1, ""en"": 38, ""es"": 0, ""fr"": 2}";idioma não português
+ALT-5457c14def4873f4bd3a;2015;Adaptação de tirinhas e gibis para o Sistema Braille e produções textuais de alunos do ensino fundamental: práticas desenvolvidas na revista Pontinhos, do Instituto Benjamin Constant;pt;en;heurística textual;"{""pt"": 0, ""en"": 28, ""es"": 1, ""fr"": 0}";idioma não português
+ALT-1f3febb66bb6feadfc64;2013;Programa de formação de inseminadores artificiais em bovinos: inclusão laboral de pessoas com deficiência visual;pt;pt;heurística textual;"{""pt"": 66, ""en"": 4, ""es"": 6, ""fr"": 3}";processado
+ALT-d9ace07db83a268cdd55;2015;A cegueira literária: olhos, ouvidos e pele entre processos e experiências de leitura;pt;en;heurística textual;"{""pt"": 3, ""en"": 34, ""es"": 0, ""fr"": 0}";idioma não português
+ALT-b918569deb3c932ec216;2009;Cronologia de uma existência:Louis Braille (1809-1852);pt;pt;heurística textual;"{""pt"": 8, ""en"": 0, ""es"": 2, ""fr"": 3}";processado
+ALT-e936c700133cd7fa27e3;2019;A utilização de jogos e brincadeiras para desenvolver conceitos e atitudes relativos à ética e à moral em pessoas com deficiência múltipla associada à deficiência visual;pt;en;heurística textual;"{""pt"": 0, ""en"": 49, ""es"": 0, ""fr"": 3}";idioma não português
+ALT-182557d30846cf3d63e1;2000;MEC investe alto em informática na educação especial - PROINESP;pt;pt;heurística textual;"{""pt"": 35, ""en"": 0, ""es"": 1, ""fr"": 3}";processado
+ALT-505000475a94beab1d56;1996;Amigo do IBC;es;pt;heurística textual;"{""pt"": 30, ""en"": 0, ""es"": 8, ""fr"": 5}";processado
+ALT-80a7010939590678bef5;2007;O processo de romantização das deficiências;pt;pt;heurística textual;"{""pt"": 51, ""en"": 1, ""es"": 9, ""fr"": 5}";processado
+ALT-fa6c412fa4b7b99e42ef;2009;Um pouco mais de Louis Braille a partir de suas cartas;pt;pt;heurística textual;"{""pt"": 26, ""en"": 2, ""es"": 5, ""fr"": 5}";processado
+ALT-54b9c25b09d8031863fe;2009;Braille, a figura humana;en;pt;heurística textual;"{""pt"": 10, ""en"": 1, ""es"": 1, ""fr"": 2}";processado
+ALT-c6aa15900204189406cc;2013;Inclusão do aluno com baixa visão: colaboração entre o educador especial e o professor da sala comum;pt;pt;heurística textual;"{""pt"": 54, ""en"": 3, ""es"": 5, ""fr"": 4}";processado
+ALT-6e14eef93a160d5e0bb0;2004;Discurso de Antonio Lisboa Fagundes da Silva, 1896;pt;pt;heurística textual;"{""pt"": 30, ""en"": 1, ""es"": 6, ""fr"": 4}";processado
+ALT-d83ffc7ba7932b29d428;1996;Influência da prática do judô no comportamento ansioso de adolescentes deficientes visuais;pt;pt;heurística textual;"{""pt"": 38, ""en"": 0, ""es"": 3, ""fr"": 3}";processado
+ALT-5770e7f69e0f2dd9a243;2006;Acuidade visual em saúde pública - nova proposta para triagem;pt;pt;heurística textual;"{""pt"": 57, ""en"": 3, ""es"": 11, ""fr"": 6}";processado
+ALT-df2566cb511c0db4edb3;2004;Regimento do Instituto Benjamin Constant (Principais dispositivos);pt;;sem resumo;{};sem resumo
+358;2014;Depoimento dos ex-alunos;pt;pt;heurística textual;"{""pt"": 27, ""en"": 1, ""es"": 5, ""fr"": 5}";processado
+ALT-e6579cdc01c2fc0aefdd;2009;O uso de brincadeiras populares adaptadas à deficiência múltipla: uma enfoque pedagógico;pt;pt;heurística textual;"{""pt"": 27, ""en"": 2, ""es"": 1, ""fr"": 2}";processado
+ALT-e1127186252a4d50c700;2007;Construções identitárias e representações sociais: o silenciamento na expressão de crianças deficientes visuais;pt;pt;heurística textual;"{""pt"": 74, ""en"": 0, ""es"": 9, ""fr"": 6}";processado
+ALT-f48cd7fe08ea5a5cd9f4;2006;Renatoo Monard da Gama Malcher: Adversidade e vitória de um homem honrado;pt;pt;heurística textual;"{""pt"": 12, ""en"": 0, ""es"": 3, ""fr"": 2}";processado
+ALT-9bd50421eb3b4f58dd09;2013;A orientação e mobilidade para cegos deficientes múltiplos: uma proposta pedagógica a partir de jogos e histórias;pt;pt;heurística textual;"{""pt"": 68, ""en"": 1, ""es"": 9, ""fr"": 3}";processado
+ALT-be5caa164e79127ff715;2005;Sobre a cegueira, a deficiência e a escravidão: o caso africano;pt;pt;heurística textual;"{""pt"": 31, ""en"": 0, ""es"": 6, ""fr"": 3}";processado
+ALT-479bb95e0ae7b9b2c01a;2017;Intermediação de imagens na inclusão de alunos com deficiência visual: as vozes dos alunos do Ensino Médio do Colégio Pedro II;pt;en;heurística textual;"{""pt"": 3, ""en"": 54, ""es"": 0, ""fr"": 1}";idioma não português
+ALT-4ca8bc338757818cbfee;2004;Anotações sobre o movimento de alunos desde a crianção do Instituto dos Cegos até esta data - 1873;pt;pt;heurística textual;"{""pt"": 45, ""en"": 0, ""es"": 6, ""fr"": 6}";processado
+ALT-6dfc1fbb42e5b482e5e7;2010;O ACESSO À INFORMAÇÃO PARA PESSOAS COM DEFICIÊNCIAS AUDITIVA E VISUAL NA BIBLIOTECA DO SENAC – CRATO (CE);pt;pt;heurística textual;"{""pt"": 39, ""en"": 0, ""es"": 2, ""fr"": 3}";processado
+ALT-7b2499c52b30dab33be4;2012;A construção de identidade de um sujeito em formação;pt;pt;heurística textual;"{""pt"": 46, ""en"": 1, ""es"": 8, ""fr"": 4}";processado
+ALT-5b678052fa4336750694;2004;Francisco Gurgulino de Souza: maestro de sons e palavras;pt;pt;heurística textual;"{""pt"": 30, ""en"": 0, ""es"": 5, ""fr"": 3}";processado
+ALT-9f07dba0fcbb00e7ae5c;2004;Decreto Nº 14.166 de 3 de dezembro de 1943 (Estabelece medidas gerais para o regime escolar do Instituto Benjamin Constant;pt;pt;heurística textual;"{""pt"": 7, ""en"": 0, ""es"": 1, ""fr"": 0}";processado
+ALT-054652e45dafdb27db84;2004;A superação de limites para conquistar um sonho;pt;pt;heurística textual;"{""pt"": 14, ""en"": 3, ""es"": 1, ""fr"": 1}";processado
+ALT-91a6b08d0a6df1b157d3;2006;O conceito de excepcionalidade: uma abordagem histórica;pt;pt;heurística textual;"{""pt"": 46, ""en"": 3, ""es"": 9, ""fr"": 5}";processado
+ALT-d0ea94f945d6ad16171c;2009;Análise Contrastiva da Compreensão de Metáforas Visuais por Escolares de Ensino Fundamental Cegos Congênitos e Não-Cegos;pt;pt;heurística textual;"{""pt"": 38, ""en"": 1, ""es"": 5, ""fr"": 4}";processado
+ALT-9089b28636a8aea47c54;2009;A casa natal de Louis Braille;es;pt;heurística textual;"{""pt"": 18, ""en"": 1, ""es"": 2, ""fr"": 4}";processado
+ALT-ef77674667801e084160;2017;Aprendendo Hidrocarbonetos através do jogo de trilha em Braille;pt;en;heurística textual;"{""pt"": 5, ""en"": 39, ""es"": 0, ""fr"": 1}";idioma não português
+ALT-78bbfa357b75d2820c1b;2005;Edison Ribeiro Lemos: tomba um combatente;pt;pt;heurística textual;"{""pt"": 38, ""en"": 0, ""es"": 4, ""fr"": 3}";processado
+ALT-f965adc6f1df2c6def72;2005;Viagem ao universo;pt;pt;heurística textual;"{""pt"": 19, ""en"": 1, ""es"": 2, ""fr"": 1}";processado
+ALT-2c9ff3d304adc0b0385f;2014;E se Louis Braille não tivesse nascido;pt;pt;heurística textual;"{""pt"": 21, ""en"": 0, ""es"": 1, ""fr"": 3}";processado
+ALT-5427b729539ace38ff29;2019;O uso de gestos, objetos e símbolos táteis por crianças com deficiência múltipla sensorial;pt;en;heurística textual;"{""pt"": 0, ""en"": 26, ""es"": 1, ""fr"": 0}";idioma não português
+ALT-6690117aa3168714eaef;2021;Análise da praticabilidade de um instrumento de avaliação do esquema corporal para crianças com cegueira;pt;pt;heurística textual;"{""pt"": 64, ""en"": 2, ""es"": 12, ""fr"": 5}";processado
+ALT-48563d2e6c82aebe35d2;1996;Acessibilidade à informação pelo deficiente visual;pt;pt;heurística textual;"{""pt"": 23, ""en"": 0, ""es"": 2, ""fr"": 4}";processado
+ALT-c93344d85e4d3a4a98a4;2004;Jonir Bechara Cerqueira: seriedade e competência;pt;pt;"metadado PT; heurística inconclusiva (revisar)";"{""pt"": 6, ""en"": 0, ""es"": 1, ""fr"": 4}";"processado; idioma a revisar"
+ALT-03d52939208abe5d3fc2;2016;Relevância dos resultados da avaliação da força muscular respiratória dos adolescentes com deficiência visual do Instituto Benjamin Constant;pt;en;heurística textual;"{""pt"": 3, ""en"": 40, ""es"": 0, ""fr"": 3}";idioma não português
+527;2004;"Prefácio de José Álvares de Azevedo para o livro ""O Instituto dos Meninos Cegos de Paris - sua História e seu Método de Ensino"", de J. Guadet";pt;pt;heurística textual;"{""pt"": 26, ""en"": 0, ""es"": 2, ""fr"": 4}";processado
+ALT-9c7bb9819408acdcee37;2005;A influência do judô na diminuição da ansiedade de adolescentes cegos;pt;pt;heurística textual;"{""pt"": 37, ""en"": 1, ""es"": 8, ""fr"": 5}";processado
+ALT-f8621d04050c44b933a6;1997;Minha trajetória no IBC;pt;pt;heurística textual;"{""pt"": 15, ""en"": 0, ""es"": 1, ""fr"": 3}";processado
+ALT-dd56fe7d9f74ffb85ca5;2013;Braille e dêixis espacial: a importância da noção espacial no processo de ensino-aprendizagem do Sistema Braille por pessoas com cegueira adquirida;pt;pt;heurística textual;"{""pt"": 32, ""en"": 1, ""es"": 6, ""fr"": 3}";processado
+ALT-b222a513e52eea3ea832;2002;Olga Solange Herval Souza: uma história de lutas e conquistas com sabor de vitórias;pt;pt;"metadado PT; heurística inconclusiva (revisar)";"{""pt"": 8, ""en"": 0, ""es"": 1, ""fr"": 2}";"processado; idioma a revisar"
+ALT-1f30a8bf08efbe33afbc;1996;O método de iniciação ao teclado para deficientes visuais de Adhemar Saide;pt;pt;heurística textual;"{""pt"": 26, ""en"": 0, ""es"": 3, ""fr"": 4}";processado
+377;2013;Ver e não ver a pessoa com deficiência visual em sua educação formal - recortes de pesquisa;pt;pt;heurística textual;"{""pt"": 29, ""en"": 1, ""es"": 3, ""fr"": 3}";processado
+819;2021;Tateando as estrelas;en;en;heurística textual;"{""pt"": 7, ""en"": 60, ""es"": 2, ""fr"": 0}";idioma não português
+ALT-ed87196e2a9b8d4a74c2;1998;Instituto Benjamin Constant 144 anos: a realidade de hoje;pt;pt;heurística textual;"{""pt"": 28, ""en"": 1, ""es"": 1, ""fr"": 3}";processado
+820;2021;Visualidades em disputa;pt;en;heurística textual;"{""pt"": 4, ""en"": 43, ""es"": 0, ""fr"": 2}";idioma não português
+817;2021;Processos artísticos inclusivos;pt;en;heurística textual;"{""pt"": 5, ""en"": 42, ""es"": 0, ""fr"": 1}";idioma não português
+821;2021;Cultura Visual e os sentidos do Patrimônio;pt;en;heurística textual;"{""pt"": 3, ""en"": 41, ""es"": 0, ""fr"": 4}";idioma não português
+ALT-ec4e1cd307c0970c971e;2004;Regimento Interno de 1854 : Título III - disciplina Capítulo XV: da separação dos alunos;pt;pt;heurística textual;"{""pt"": 23, ""en"": 4, ""es"": 1, ""fr"": 3}";processado
+ALT-791c30e65543cb79792b;2026;Acessibilidade digital para pessoas com baixa visão: uma análise da literatura sobre as Web Content Accessibility Guidelines (WCAG) 2.2 no contexto brasileiro;pt;en;heurística textual;"{""pt"": 3, ""en"": 45, ""es"": 2, ""fr"": 1}";idioma não português

@@ -1,0 +1,95 @@
+18:24:19 | INFO | INÍCIO | coleta alternativa independente do site do IBC | /Users/marianamonteirodesouzabarbosa/Downloads/resultado_ibc_v4
+18:24:19 | INFO | ETAPA 1/5 | Stopwords CHAVE MF200
+18:24:19 | INFO | Stopwords reaproveitadas do cache da coleta anterior.
+18:24:19 | INFO | 200 stopwords.
+18:24:19 | INFO | ETAPA 2/5 | Carregando registros e fontes
+18:24:19 | INFO | REAPROVEITADOS | 212 registros do arquivo /Users/marianamonteirodesouzabarbosa/Downloads/resultado_ibc_openalex/registros_brutos.json
+18:24:19 | INFO | ETAPA 3/5 | Deduplicando e enriquecendo metadados
+18:24:19 | INFO | TRIAGEM | 2 candidatos a documentos não científicos | mantidos
+18:24:19 | INFO | 212 registros brutos -> 212 registros únicos (deduplicação conservadora).
+18:24:19 | INFO | ETAPA 4/5 | Dicionário autoral e extração de termos
+18:24:19 | INFO | 0 compostos identificados nas palavras-chave autorais.
+18:24:19 | WARNING | Nenhum composto autoral disponível; ID conterá apenas palavras isoladas dos resumos.
+18:24:19 | INFO | IDIOMA | pt -> en | Uma análise dos recursos didáticos táteis adaptados ao ensino de ciências a alunos com deficiência visual inseridos no ensino fundamental
+18:24:19 | INFO | IDIOMA | es -> en | Proposta para o ensino de conteúdo de matemática a estudantes cegos
+18:24:19 | INFO | IDIOMA | es -> pt | Mapas táteis padronizados e acessíveis na web
+18:24:19 | INFO | IDIOMA | fr -> pt | O legado de Louis Braille
+18:24:19 | INFO | IDIOMA | pt -> en | Tecnologia assistiva como agenda de inclusão de pessoas com deficiência visual
+18:24:19 | INFO | IDIOMA | pt -> en | Ensino de ciências para deficientes visuais: desenvolvimento de modelos didáticos no Instituto Benjamin Constant
+18:24:19 | INFO | RESUMOS 25/212 (11.8%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
+18:24:19 | INFO | IDIOMA | pt -> en | Imagem tátil tridimensional para o acesso de crianças cegas congênitas ao potencial comunicativo de imagens gráficas
+18:24:19 | INFO | IDIOMA | pt -> es | As especificidades do ensino e da aprendizagem da leitura por meio do Sistema Braille na alfabetização de alunos cegos
+18:24:19 | INFO | IDIOMA | pt -> en | Aprendizagens dos alunos com deficiência visual e o atendimento educacional especializado - AEE
+18:24:19 | INFO | IDIOMA | pt -> en | Tecnologias assistivas e empregabilidade da pessoa com deficiência visual
+18:24:19 | INFO | IDIOMA | pt -> en | Matemática inclusiva em ação: um estudo de caso de deficiência visual na Educação Básica
+18:24:19 | INFO | IDIOMA | es -> pt | O Instituto Benjamin Constant e o Sistema Braille
+18:24:19 | INFO | IDIOMA | pt -> en | A brincadeira de faz de conta e sua influência no processo de alfabetização de crianças cegas
+18:24:19 | INFO | RESUMOS 50/212 (23.6%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
+18:24:19 | INFO | IDIOMA | pt -> en | A pedagogia multissensorial com crianças cegas ou com baixa visão
+18:24:19 | INFO | IDIOMA | pt -> en | Educação alimentar e nutricional como instrumento de promoção da autonomia e inclusão social de pessoas cegas
+18:24:19 | INFO | IDIOMA | pt -> en | As Tecnologias da Informação e Comunicação como recurso de inclusão do aluno com deficiência visual
+18:24:19 | INFO | IDIOMA | pt -> en | Observação da revisão de gráficos e tabelas de Estatística adaptados em livros didáticos de Matemática em Braille produzidos pelo Instituto Benjamin Constant
+18:24:19 | INFO | IDIOMA | pt -> en | Ensino de Química para alunos com deficiência visual: estudos sobre a formação de modelos mentais de compostos orgânicos
+18:24:19 | INFO | IDIOMA | pt -> en | Horizontes da Educação Matemática Inclusiva envolvendo cegos: mapeando teses e dissertações
+18:24:19 | INFO | RESUMOS 75/212 (35.4%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
+18:24:19 | INFO | IDIOMA | pt -> en | Análise comparativa da acessibilidade para cegos: contextos culturais
+18:24:19 | INFO | IDIOMA | pt -> en | Áudio-descrição na escola: uma proposta pedagógica inclusiva de acessibilidade cultural
+18:24:19 | INFO | IDIOMA | pt -> en | Um olhar sobre a história da educação do deficiente visual no município de Piracicaba/SP
+18:24:19 | INFO | IDIOMA | pt -> en | Braille, quanto mais precoce melhor
+18:24:19 | INFO | IDIOMA | pt -> en | Análises e discussões acerca do uso de um material didático táctil para o ensino do tema padrões de herança a estudantes com deficiência visual
+18:24:19 | INFO | IDIOMA | pt -> en | Tecnologia assistiva e educação híbrida: possibilidades de inclusão
+18:24:19 | INFO | IDIOMA | pt -> en | A roda como método de aprendizado do movimento com pessoas com deficiência visual: o papel dos relatos de campo na pesquisa-intervenção
+18:24:19 | INFO | IDIOMA | pt -> en | O ensino de matemática para pessoas com deficiência visual no Brasil: um estudo bibliográfico
+18:24:19 | INFO | IDIOMA | pt -> en | Um estudo sobre a compatibilidade do aplicativo musical GarageBand com o VoiceOver
+18:24:19 | INFO | IDIOMA | pt -> en | Pistas para o ensino da língua escrita em Braille: análise de erros presentes na produção textual
+18:24:19 | INFO | RESUMOS 100/212 (47.2%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
+18:24:19 | INFO | IDIOMA | pt -> en | Uma perspectiva sobre a inclusão de cegos: considerações de uma professora de matemática
+18:24:19 | INFO | IDIOMA | hu -> pt | Cegueira e metáfora
+18:24:19 | INFO | IDIOMA | pt -> en | Comunicação alternativa tátil para crianças com deficiência múltipla sensorial
+18:24:19 | INFO | IDIOMA | pl -> pt | A luz e o cego
+18:24:19 | INFO | IDIOMA | pt -> en | A inclusão de um aluno cego nas aulas de Geografia dos anos finais do Ensino Fundamental, no município de Nova Iguaçu
+18:24:19 | INFO | IDIOMA | pt -> en | Adaptação de tecnologias de apoio em crianças com baixa visão na Sala de Recursos Multifuncional: estudo de caso
+18:24:19 | INFO | IDIOMA | pt -> en | Construtor de Gráficos: uma proposta para autonomia na construção e interpretação de gráficos por alunos cegos
+18:24:19 | INFO | IDIOMA | pt -> en | Do macroscópico ao microscópico: uma proposta de confecção e aplicação de um modelo tátil para o ensino de histologia a estudantes com deficiência visual
+18:24:19 | INFO | IDIOMA | pt -> en | Perfil dos estudantes com deficiência visual pelo Censo Escolar — Brasil, 2008-2015
+18:24:19 | INFO | IDIOMA | pt -> en | Vantagens e desvantagens na mobilidade da pessoa cega com cão-guia
+18:24:19 | INFO | IDIOMA | pt -> en | Informação e inclusão acadêmica: um estudo sobre as necessidades socioinformacionais dos universitários cegos e com baixa visão do campus I da UFPB
+18:24:19 | INFO | IDIOMA | pt -> en | Novos livros multissensoriais para crianças deficientes visuais
+18:24:19 | INFO | RESUMOS 125/212 (59.0%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
+18:24:19 | INFO | IDIOMA | pt -> en | O Instituto Benjamin Constant como instituição disseminadora de pesquisa científica na área da deficiência visual
+18:24:19 | INFO | IDIOMA | pt -> en | Surdocegueira adquirida: o impacto dessa condição nas relações sociais do sujeito
+18:24:19 | INFO | IDIOMA | pt -> en | Formação dos licenciandos para o trabalho com alunos cegos ou com baixa visão: um estudo desenvolvido na Universidade Federal de São Carlos
+18:24:19 | INFO | IDIOMA | pt -> en | Cantando, brincando e aprendendo: a importância das músicas e histórias infantis para o aprendizado de conceitos por crianças cegas
+18:24:19 | INFO | IDIOMA | pt -> en | Possibilidades do KitFis como recurso para promover o ensino de Física para estudantes cegos
+18:24:19 | INFO | IDIOMA | pt -> en | Representações sociais no discurso da "inclusão" de alunos com deficiência visual
+18:24:19 | INFO | IDIOMA | pt -> en | Argumentação e prova em matemática: análise de um estudo realizado com alunos cegos
+18:24:19 | INFO | IDIOMA | pt -> en | Educação matemática inclusiva e a surdocegueira
+18:24:19 | INFO | IDIOMA | pt -> en | O estudante com deficiência visual no Ensino Superior e a aprendizagem ativa: uma questão de acessibilidade
+18:24:19 | INFO | IDIOMA | pt -> en | Como fazer sentido(s): uma análise da audiodescrição da adaptação fílmica de “Entrevista”, de Rubem Fonseca
+18:24:19 | INFO | IDIOMA | pt -> en | Alunos com deficiência visual em sala de aula: vou te contar o que estamos fazendo!
+18:24:19 | INFO | RESUMOS 150/212 (70.8%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
+18:24:19 | INFO | IDIOMA | pt -> en | Aspectos da subjetividade de um aluno com deficiência visual
+18:24:19 | INFO | IDIOMA | pt -> en | A intervenção fonoaudiológica na surdocegueira: estudo de caso
+18:24:19 | INFO | IDIOMA | pt -> en | Validação de material em relevo para auxiliar o processo ensino-aprendizagem de diagramas na área computacional para alunos com deficiência visual
+18:24:19 | INFO | IDIOMA | pt -> en | A importância da mediação familiar para o processo de inclusão da criança com deficiência visual: um estudo de caso
+18:24:19 | INFO | IDIOMA | pt -> en | Adaptação de tirinhas e gibis para o Sistema Braille e produções textuais de alunos do ensino fundamental: práticas desenvolvidas na revista Pontinhos, do Instituto Benjamin Constant
+18:24:19 | INFO | IDIOMA | pt -> en | A cegueira literária: olhos, ouvidos e pele entre processos e experiências de leitura
+18:24:19 | INFO | IDIOMA | pt -> en | A utilização de jogos e brincadeiras para desenvolver conceitos e atitudes relativos à ética e à moral em pessoas com deficiência múltipla associada à deficiência visual
+18:24:19 | INFO | IDIOMA | es -> pt | Amigo do IBC
+18:24:19 | INFO | IDIOMA | en -> pt | Braille, a figura humana
+18:24:19 | INFO | RESUMOS 175/212 (82.5%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
+18:24:19 | INFO | IDIOMA | pt -> en | Intermediação de imagens na inclusão de alunos com deficiência visual: as vozes dos alunos do Ensino Médio do Colégio Pedro II
+18:24:19 | INFO | IDIOMA | es -> pt | A casa natal de Louis Braille
+18:24:19 | INFO | IDIOMA | pt -> en | Aprendendo Hidrocarbonetos através do jogo de trilha em Braille
+18:24:19 | INFO | IDIOMA | pt -> en | O uso de gestos, objetos e símbolos táteis por crianças com deficiência múltipla sensorial
+18:24:19 | INFO | IDIOMA | pt -> en | Relevância dos resultados da avaliação da força muscular respiratória dos adolescentes com deficiência visual do Instituto Benjamin Constant
+18:24:19 | INFO | RESUMOS 200/212 (94.3%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
+18:24:19 | INFO | IDIOMA | pt -> en | Visualidades em disputa
+18:24:19 | INFO | IDIOMA | pt -> en | Processos artísticos inclusivos
+18:24:19 | INFO | IDIOMA | pt -> en | Cultura Visual e os sentidos do Patrimônio
+18:24:19 | INFO | IDIOMA | pt -> en | Acessibilidade digital para pessoas com baixa visão: uma análise da literatura sobre as Web Content Accessibility Guidelines (WCAG) 2.2 no contexto brasileiro
+18:24:19 | INFO | RESUMOS 212/212 (100.0%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
+18:24:19 | INFO | ETAPA 5/5 | Exportando
+18:24:19 | INFO | FIM | 212 registros únicos | 3 sem resumo | 212 sem DE | 0 avisos | tempo 00:00:00
+18:24:19 | INFO | TXT: /Users/marianamonteirodesouzabarbosa/Downloads/resultado_ibc_v4/benjamin_constant_wos.txt
+18:24:19 | WARNING | Cobertura alternativa: consulte cobertura.csv e relatorio.json; não equivale à totalidade das edições.
