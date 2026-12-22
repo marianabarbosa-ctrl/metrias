@@ -1,95 +1,169 @@
-18:24:19 | INFO | INÍCIO | coleta alternativa independente do site do IBC | /Users/marianamonteirodesouzabarbosa/Downloads/resultado_ibc_v4
-18:24:19 | INFO | ETAPA 1/5 | Stopwords CHAVE MF200
-18:24:19 | INFO | Stopwords reaproveitadas do cache da coleta anterior.
-18:24:19 | INFO | 200 stopwords.
-18:24:19 | INFO | ETAPA 2/5 | Carregando registros e fontes
-18:24:19 | INFO | REAPROVEITADOS | 212 registros do arquivo /Users/marianamonteirodesouzabarbosa/Downloads/resultado_ibc_openalex/registros_brutos.json
-18:24:19 | INFO | ETAPA 3/5 | Deduplicando e enriquecendo metadados
-18:24:19 | INFO | TRIAGEM | 2 candidatos a documentos não científicos | mantidos
-18:24:19 | INFO | 212 registros brutos -> 212 registros únicos (deduplicação conservadora).
-18:24:19 | INFO | ETAPA 4/5 | Dicionário autoral e extração de termos
-18:24:19 | INFO | 0 compostos identificados nas palavras-chave autorais.
-18:24:19 | WARNING | Nenhum composto autoral disponível; ID conterá apenas palavras isoladas dos resumos.
-18:24:19 | INFO | IDIOMA | pt -> en | Uma análise dos recursos didáticos táteis adaptados ao ensino de ciências a alunos com deficiência visual inseridos no ensino fundamental
-18:24:19 | INFO | IDIOMA | es -> en | Proposta para o ensino de conteúdo de matemática a estudantes cegos
-18:24:19 | INFO | IDIOMA | es -> pt | Mapas táteis padronizados e acessíveis na web
-18:24:19 | INFO | IDIOMA | fr -> pt | O legado de Louis Braille
-18:24:19 | INFO | IDIOMA | pt -> en | Tecnologia assistiva como agenda de inclusão de pessoas com deficiência visual
-18:24:19 | INFO | IDIOMA | pt -> en | Ensino de ciências para deficientes visuais: desenvolvimento de modelos didáticos no Instituto Benjamin Constant
-18:24:19 | INFO | RESUMOS 25/212 (11.8%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
-18:24:19 | INFO | IDIOMA | pt -> en | Imagem tátil tridimensional para o acesso de crianças cegas congênitas ao potencial comunicativo de imagens gráficas
-18:24:19 | INFO | IDIOMA | pt -> es | As especificidades do ensino e da aprendizagem da leitura por meio do Sistema Braille na alfabetização de alunos cegos
-18:24:19 | INFO | IDIOMA | pt -> en | Aprendizagens dos alunos com deficiência visual e o atendimento educacional especializado - AEE
-18:24:19 | INFO | IDIOMA | pt -> en | Tecnologias assistivas e empregabilidade da pessoa com deficiência visual
-18:24:19 | INFO | IDIOMA | pt -> en | Matemática inclusiva em ação: um estudo de caso de deficiência visual na Educação Básica
-18:24:19 | INFO | IDIOMA | es -> pt | O Instituto Benjamin Constant e o Sistema Braille
-18:24:19 | INFO | IDIOMA | pt -> en | A brincadeira de faz de conta e sua influência no processo de alfabetização de crianças cegas
-18:24:19 | INFO | RESUMOS 50/212 (23.6%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
-18:24:19 | INFO | IDIOMA | pt -> en | A pedagogia multissensorial com crianças cegas ou com baixa visão
-18:24:19 | INFO | IDIOMA | pt -> en | Educação alimentar e nutricional como instrumento de promoção da autonomia e inclusão social de pessoas cegas
-18:24:19 | INFO | IDIOMA | pt -> en | As Tecnologias da Informação e Comunicação como recurso de inclusão do aluno com deficiência visual
-18:24:19 | INFO | IDIOMA | pt -> en | Observação da revisão de gráficos e tabelas de Estatística adaptados em livros didáticos de Matemática em Braille produzidos pelo Instituto Benjamin Constant
-18:24:19 | INFO | IDIOMA | pt -> en | Ensino de Química para alunos com deficiência visual: estudos sobre a formação de modelos mentais de compostos orgânicos
-18:24:19 | INFO | IDIOMA | pt -> en | Horizontes da Educação Matemática Inclusiva envolvendo cegos: mapeando teses e dissertações
-18:24:19 | INFO | RESUMOS 75/212 (35.4%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
-18:24:19 | INFO | IDIOMA | pt -> en | Análise comparativa da acessibilidade para cegos: contextos culturais
-18:24:19 | INFO | IDIOMA | pt -> en | Áudio-descrição na escola: uma proposta pedagógica inclusiva de acessibilidade cultural
-18:24:19 | INFO | IDIOMA | pt -> en | Um olhar sobre a história da educação do deficiente visual no município de Piracicaba/SP
-18:24:19 | INFO | IDIOMA | pt -> en | Braille, quanto mais precoce melhor
-18:24:19 | INFO | IDIOMA | pt -> en | Análises e discussões acerca do uso de um material didático táctil para o ensino do tema padrões de herança a estudantes com deficiência visual
-18:24:19 | INFO | IDIOMA | pt -> en | Tecnologia assistiva e educação híbrida: possibilidades de inclusão
-18:24:19 | INFO | IDIOMA | pt -> en | A roda como método de aprendizado do movimento com pessoas com deficiência visual: o papel dos relatos de campo na pesquisa-intervenção
-18:24:19 | INFO | IDIOMA | pt -> en | O ensino de matemática para pessoas com deficiência visual no Brasil: um estudo bibliográfico
-18:24:19 | INFO | IDIOMA | pt -> en | Um estudo sobre a compatibilidade do aplicativo musical GarageBand com o VoiceOver
-18:24:19 | INFO | IDIOMA | pt -> en | Pistas para o ensino da língua escrita em Braille: análise de erros presentes na produção textual
-18:24:19 | INFO | RESUMOS 100/212 (47.2%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
-18:24:19 | INFO | IDIOMA | pt -> en | Uma perspectiva sobre a inclusão de cegos: considerações de uma professora de matemática
-18:24:19 | INFO | IDIOMA | hu -> pt | Cegueira e metáfora
-18:24:19 | INFO | IDIOMA | pt -> en | Comunicação alternativa tátil para crianças com deficiência múltipla sensorial
-18:24:19 | INFO | IDIOMA | pl -> pt | A luz e o cego
-18:24:19 | INFO | IDIOMA | pt -> en | A inclusão de um aluno cego nas aulas de Geografia dos anos finais do Ensino Fundamental, no município de Nova Iguaçu
-18:24:19 | INFO | IDIOMA | pt -> en | Adaptação de tecnologias de apoio em crianças com baixa visão na Sala de Recursos Multifuncional: estudo de caso
-18:24:19 | INFO | IDIOMA | pt -> en | Construtor de Gráficos: uma proposta para autonomia na construção e interpretação de gráficos por alunos cegos
-18:24:19 | INFO | IDIOMA | pt -> en | Do macroscópico ao microscópico: uma proposta de confecção e aplicação de um modelo tátil para o ensino de histologia a estudantes com deficiência visual
-18:24:19 | INFO | IDIOMA | pt -> en | Perfil dos estudantes com deficiência visual pelo Censo Escolar — Brasil, 2008-2015
-18:24:19 | INFO | IDIOMA | pt -> en | Vantagens e desvantagens na mobilidade da pessoa cega com cão-guia
-18:24:19 | INFO | IDIOMA | pt -> en | Informação e inclusão acadêmica: um estudo sobre as necessidades socioinformacionais dos universitários cegos e com baixa visão do campus I da UFPB
-18:24:19 | INFO | IDIOMA | pt -> en | Novos livros multissensoriais para crianças deficientes visuais
-18:24:19 | INFO | RESUMOS 125/212 (59.0%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
-18:24:19 | INFO | IDIOMA | pt -> en | O Instituto Benjamin Constant como instituição disseminadora de pesquisa científica na área da deficiência visual
-18:24:19 | INFO | IDIOMA | pt -> en | Surdocegueira adquirida: o impacto dessa condição nas relações sociais do sujeito
-18:24:19 | INFO | IDIOMA | pt -> en | Formação dos licenciandos para o trabalho com alunos cegos ou com baixa visão: um estudo desenvolvido na Universidade Federal de São Carlos
-18:24:19 | INFO | IDIOMA | pt -> en | Cantando, brincando e aprendendo: a importância das músicas e histórias infantis para o aprendizado de conceitos por crianças cegas
-18:24:19 | INFO | IDIOMA | pt -> en | Possibilidades do KitFis como recurso para promover o ensino de Física para estudantes cegos
-18:24:19 | INFO | IDIOMA | pt -> en | Representações sociais no discurso da "inclusão" de alunos com deficiência visual
-18:24:19 | INFO | IDIOMA | pt -> en | Argumentação e prova em matemática: análise de um estudo realizado com alunos cegos
-18:24:19 | INFO | IDIOMA | pt -> en | Educação matemática inclusiva e a surdocegueira
-18:24:19 | INFO | IDIOMA | pt -> en | O estudante com deficiência visual no Ensino Superior e a aprendizagem ativa: uma questão de acessibilidade
-18:24:19 | INFO | IDIOMA | pt -> en | Como fazer sentido(s): uma análise da audiodescrição da adaptação fílmica de “Entrevista”, de Rubem Fonseca
-18:24:19 | INFO | IDIOMA | pt -> en | Alunos com deficiência visual em sala de aula: vou te contar o que estamos fazendo!
-18:24:19 | INFO | RESUMOS 150/212 (70.8%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
-18:24:19 | INFO | IDIOMA | pt -> en | Aspectos da subjetividade de um aluno com deficiência visual
-18:24:19 | INFO | IDIOMA | pt -> en | A intervenção fonoaudiológica na surdocegueira: estudo de caso
-18:24:19 | INFO | IDIOMA | pt -> en | Validação de material em relevo para auxiliar o processo ensino-aprendizagem de diagramas na área computacional para alunos com deficiência visual
-18:24:19 | INFO | IDIOMA | pt -> en | A importância da mediação familiar para o processo de inclusão da criança com deficiência visual: um estudo de caso
-18:24:19 | INFO | IDIOMA | pt -> en | Adaptação de tirinhas e gibis para o Sistema Braille e produções textuais de alunos do ensino fundamental: práticas desenvolvidas na revista Pontinhos, do Instituto Benjamin Constant
-18:24:19 | INFO | IDIOMA | pt -> en | A cegueira literária: olhos, ouvidos e pele entre processos e experiências de leitura
-18:24:19 | INFO | IDIOMA | pt -> en | A utilização de jogos e brincadeiras para desenvolver conceitos e atitudes relativos à ética e à moral em pessoas com deficiência múltipla associada à deficiência visual
-18:24:19 | INFO | IDIOMA | es -> pt | Amigo do IBC
-18:24:19 | INFO | IDIOMA | en -> pt | Braille, a figura humana
-18:24:19 | INFO | RESUMOS 175/212 (82.5%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
-18:24:19 | INFO | IDIOMA | pt -> en | Intermediação de imagens na inclusão de alunos com deficiência visual: as vozes dos alunos do Ensino Médio do Colégio Pedro II
-18:24:19 | INFO | IDIOMA | es -> pt | A casa natal de Louis Braille
-18:24:19 | INFO | IDIOMA | pt -> en | Aprendendo Hidrocarbonetos através do jogo de trilha em Braille
-18:24:19 | INFO | IDIOMA | pt -> en | O uso de gestos, objetos e símbolos táteis por crianças com deficiência múltipla sensorial
-18:24:19 | INFO | IDIOMA | pt -> en | Relevância dos resultados da avaliação da força muscular respiratória dos adolescentes com deficiência visual do Instituto Benjamin Constant
-18:24:19 | INFO | RESUMOS 200/212 (94.3%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
-18:24:19 | INFO | IDIOMA | pt -> en | Visualidades em disputa
-18:24:19 | INFO | IDIOMA | pt -> en | Processos artísticos inclusivos
-18:24:19 | INFO | IDIOMA | pt -> en | Cultura Visual e os sentidos do Patrimônio
-18:24:19 | INFO | IDIOMA | pt -> en | Acessibilidade digital para pessoas com baixa visão: uma análise da literatura sobre as Web Content Accessibility Guidelines (WCAG) 2.2 no contexto brasileiro
-18:24:19 | INFO | RESUMOS 212/212 (100.0%) | decorrido 00:00:00 | restante estimado 00:00:00 | 
-18:24:19 | INFO | ETAPA 5/5 | Exportando
-18:24:19 | INFO | FIM | 212 registros únicos | 3 sem resumo | 212 sem DE | 0 avisos | tempo 00:00:00
-18:24:19 | INFO | TXT: /Users/marianamonteirodesouzabarbosa/Downloads/resultado_ibc_v4/benjamin_constant_wos.txt
-18:24:19 | WARNING | Cobertura alternativa: consulte cobertura.csv e relatorio.json; não equivale à totalidade das edições.
+18:35:54 | INFO | INÍCIO | coleta alternativa independente do site do IBC | /Users/marianamonteirodesouzabarbosa/Downloads/resultado_ibc_v5
+18:35:54 | INFO | ETAPA 1/5 | Stopwords CHAVE MF200
+18:35:54 | INFO | Stopwords de arquivo local: /Users/marianamonteirodesouzabarbosa/Downloads/resultado_ibc_v4/chave.MF200.txt
+18:35:54 | INFO | 200 stopwords.
+18:35:54 | INFO | ETAPA 2/5 | Carregando registros e fontes
+18:35:54 | INFO | REAPROVEITADOS | 212 registros do arquivo /Users/marianamonteirodesouzabarbosa/Downloads/resultado_ibc_v4/artigos.json
+18:35:54 | INFO | ETAPA 3/5 | Deduplicando e enriquecendo metadados
+18:35:54 | INFO | TRIAGEM | 2 candidatos a documentos não científicos | mantidos
+18:35:54 | INFO | 212 registros brutos -> 212 registros únicos (deduplicação conservadora).
+18:35:54 | INFO | ETAPA 4/5 | VOCEA e extração de termos
+18:35:54 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=a
+18:35:55 | INFO | RECEBIDO | HTTP 200 | 255332 bytes | 0.3s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=a
+18:35:55 | INFO | VOCEA | letra a | 964 resultados
+18:35:55 | INFO | VOCEA 1/39 (2.6%) | decorrido 00:00:00 | restante estimado 00:00:11 | 964 entradas antes de deduplicar
+18:35:56 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=b
+18:35:56 | INFO | RECEBIDO | HTTP 200 | 52751 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=b
+18:35:56 | INFO | VOCEA | letra b | 201 resultados
+18:35:56 | INFO | VOCEA 2/39 (5.1%) | decorrido 00:00:01 | restante estimado 00:00:31 | 1165 entradas antes de deduplicar
+18:35:57 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=c
+18:35:58 | INFO | RECEBIDO | HTTP 200 | 414506 bytes | 0.3s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=c
+18:35:58 | INFO | VOCEA | letra c | 1565 resultados
+18:35:58 | INFO | VOCEA 3/39 (7.7%) | decorrido 00:00:03 | restante estimado 00:00:39 | 2734 entradas antes de deduplicar
+18:35:59 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=d
+18:35:59 | INFO | RECEBIDO | HTTP 200 | 174945 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=d
+18:35:59 | INFO | VOCEA | letra d | 659 resultados
+18:35:59 | INFO | VOCEA 4/39 (10.3%) | decorrido 00:00:04 | restante estimado 00:00:41 | 3394 entradas antes de deduplicar
+18:36:00 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=e
+18:36:01 | INFO | RECEBIDO | HTTP 200 | 424795 bytes | 0.3s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=e
+18:36:01 | INFO | VOCEA | letra e | 1587 resultados
+18:36:01 | INFO | VOCEA 5/39 (12.8%) | decorrido 00:00:06 | restante estimado 00:00:43 | 4982 entradas antes de deduplicar
+18:36:02 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=f
+18:36:02 | INFO | RECEBIDO | HTTP 200 | 166370 bytes | 0.3s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=f
+18:36:02 | INFO | VOCEA | letra f | 621 resultados
+18:36:02 | INFO | VOCEA 6/39 (15.4%) | decorrido 00:00:07 | restante estimado 00:00:43 | 5599 entradas antes de deduplicar
+18:36:03 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=g
+18:36:04 | INFO | RECEBIDO | HTTP 200 | 98283 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=g
+18:36:04 | INFO | VOCEA | letra g | 370 resultados
+18:36:04 | INFO | VOCEA 7/39 (17.9%) | decorrido 00:00:09 | restante estimado 00:00:42 | 5968 entradas antes de deduplicar
+18:36:05 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=h
+18:36:05 | INFO | RECEBIDO | HTTP 200 | 89820 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=h
+18:36:05 | INFO | VOCEA | letra h | 332 resultados
+18:36:05 | INFO | VOCEA 8/39 (20.5%) | decorrido 00:00:10 | restante estimado 00:00:41 | 6300 entradas antes de deduplicar
+18:36:06 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=i
+18:36:07 | INFO | RECEBIDO | HTTP 200 | 226756 bytes | 0.3s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=i
+18:36:07 | INFO | VOCEA | letra i | 842 resultados
+18:36:07 | INFO | VOCEA 9/39 (23.1%) | decorrido 00:00:12 | restante estimado 00:00:41 | 7144 entradas antes de deduplicar
+18:36:08 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=j
+18:36:08 | INFO | RECEBIDO | HTTP 200 | 35741 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=j
+18:36:08 | INFO | VOCEA | letra j | 135 resultados
+18:36:08 | INFO | VOCEA 10/39 (25.6%) | decorrido 00:00:13 | restante estimado 00:00:39 | 7284 entradas antes de deduplicar
+18:36:09 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=k
+18:36:10 | INFO | RECEBIDO | HTTP 200 | 914 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=k
+18:36:10 | INFO | VOCEA | letra k | 2 resultados
+18:36:10 | INFO | VOCEA 11/39 (28.2%) | decorrido 00:00:15 | restante estimado 00:00:38 | 7286 entradas antes de deduplicar
+18:36:11 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=l
+18:36:11 | INFO | RECEBIDO | HTTP 200 | 158822 bytes | 0.3s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=l
+18:36:11 | INFO | VOCEA | letra l | 599 resultados
+18:36:11 | INFO | VOCEA 12/39 (30.8%) | decorrido 00:00:16 | restante estimado 00:00:38 | 7887 entradas antes de deduplicar
+18:36:12 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=m
+18:36:13 | INFO | RECEBIDO | HTTP 200 | 252984 bytes | 0.3s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=m
+18:36:13 | INFO | VOCEA | letra m | 952 resultados
+18:36:13 | INFO | VOCEA 13/39 (33.3%) | decorrido 00:00:18 | restante estimado 00:00:36 | 8839 entradas antes de deduplicar
+18:36:14 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=n
+18:36:14 | INFO | RECEBIDO | HTTP 200 | 61053 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=n
+18:36:14 | INFO | VOCEA | letra n | 231 resultados
+18:36:14 | INFO | VOCEA 14/39 (35.9%) | decorrido 00:00:19 | restante estimado 00:00:35 | 9070 entradas antes de deduplicar
+18:36:15 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=o
+18:36:16 | INFO | RECEBIDO | HTTP 200 | 56773 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=o
+18:36:16 | INFO | VOCEA | letra o | 211 resultados
+18:36:16 | INFO | VOCEA 15/39 (38.5%) | decorrido 00:00:21 | restante estimado 00:00:34 | 9281 entradas antes de deduplicar
+18:36:17 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=p
+18:36:17 | INFO | RECEBIDO | HTTP 200 | 597348 bytes | 0.4s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=p
+18:36:17 | INFO | VOCEA | letra p | 2212 resultados
+18:36:17 | INFO | VOCEA 16/39 (41.0%) | decorrido 00:00:23 | restante estimado 00:00:33 | 11494 entradas antes de deduplicar
+18:36:19 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=q
+18:36:19 | INFO | RECEBIDO | HTTP 200 | 20075 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=q
+18:36:19 | INFO | VOCEA | letra q | 72 resultados
+18:36:19 | INFO | VOCEA 17/39 (43.6%) | decorrido 00:00:24 | restante estimado 00:00:31 | 11588 entradas antes de deduplicar
+18:36:20 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=r
+18:36:20 | INFO | RECEBIDO | HTTP 200 | 236464 bytes | 0.4s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=r
+18:36:20 | INFO | VOCEA | letra r | 876 resultados
+18:36:20 | INFO | VOCEA 18/39 (46.2%) | decorrido 00:00:26 | restante estimado 00:00:30 | 12470 entradas antes de deduplicar
+18:36:22 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=s
+18:36:22 | INFO | RECEBIDO | HTTP 200 | 186719 bytes | 0.3s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=s
+18:36:22 | INFO | VOCEA | letra s | 701 resultados
+18:36:22 | INFO | VOCEA 19/39 (48.7%) | decorrido 00:00:27 | restante estimado 00:00:28 | 13172 entradas antes de deduplicar
+18:36:23 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=t
+18:36:23 | INFO | RECEBIDO | HTTP 200 | 199311 bytes | 0.4s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=t
+18:36:23 | INFO | VOCEA | letra t | 745 resultados
+18:36:23 | INFO | VOCEA 20/39 (51.3%) | decorrido 00:00:29 | restante estimado 00:00:27 | 13917 entradas antes de deduplicar
+18:36:25 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=u
+18:36:25 | INFO | RECEBIDO | HTTP 200 | 43395 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=u
+18:36:25 | INFO | VOCEA | letra u | 159 resultados
+18:36:25 | INFO | VOCEA 21/39 (53.8%) | decorrido 00:00:30 | restante estimado 00:00:25 | 14078 entradas antes de deduplicar
+18:36:26 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=v
+18:36:26 | INFO | RECEBIDO | HTTP 200 | 60520 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=v
+18:36:26 | INFO | VOCEA | letra v | 231 resultados
+18:36:26 | INFO | VOCEA 22/39 (56.4%) | decorrido 00:00:31 | restante estimado 00:00:24 | 14309 entradas antes de deduplicar
+18:36:28 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=w
+18:36:28 | INFO | RECEBIDO | HTTP 200 | 367 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=w
+18:36:28 | INFO | VOCEA | letra w | 0 resultados
+18:36:28 | INFO | VOCEA 23/39 (59.0%) | decorrido 00:00:33 | restante estimado 00:00:23 | 14309 entradas antes de deduplicar
+18:36:29 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=x
+18:36:29 | INFO | RECEBIDO | HTTP 200 | 626 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=x
+18:36:29 | INFO | VOCEA | letra x | 1 resultados
+18:36:29 | INFO | VOCEA 24/39 (61.5%) | decorrido 00:00:34 | restante estimado 00:00:21 | 14310 entradas antes de deduplicar
+18:36:31 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=y
+18:36:31 | INFO | RECEBIDO | HTTP 200 | 367 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=y
+18:36:31 | INFO | VOCEA | letra y | 0 resultados
+18:36:31 | INFO | VOCEA 25/39 (64.1%) | decorrido 00:00:36 | restante estimado 00:00:20 | 14310 entradas antes de deduplicar
+18:36:32 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=z
+18:36:32 | INFO | RECEBIDO | HTTP 200 | 1996 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=z
+18:36:32 | INFO | VOCEA | letra z | 6 resultados
+18:36:32 | INFO | VOCEA 26/39 (66.7%) | decorrido 00:00:37 | restante estimado 00:00:18 | 14318 entradas antes de deduplicar
+18:36:34 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A1
+18:36:34 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.2s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A1
+18:36:34 | WARNING | VOCEA | letra á | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:34 | INFO | VOCEA 27/39 (69.2%) | decorrido 00:00:39 | restante estimado 00:00:17 | 14318 entradas antes de deduplicar
+18:36:35 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A0
+18:36:35 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A0
+18:36:35 | WARNING | VOCEA | letra à | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:35 | INFO | VOCEA 28/39 (71.8%) | decorrido 00:00:40 | restante estimado 00:00:16 | 14318 entradas antes de deduplicar
+18:36:37 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A2
+18:36:37 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A2
+18:36:37 | WARNING | VOCEA | letra â | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:37 | INFO | VOCEA 29/39 (74.4%) | decorrido 00:00:42 | restante estimado 00:00:14 | 14318 entradas antes de deduplicar
+18:36:38 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A3
+18:36:38 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A3
+18:36:38 | WARNING | VOCEA | letra ã | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:38 | INFO | VOCEA 30/39 (76.9%) | decorrido 00:00:43 | restante estimado 00:00:13 | 14318 entradas antes de deduplicar
+18:36:40 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A9
+18:36:40 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A9
+18:36:40 | WARNING | VOCEA | letra é | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:40 | INFO | VOCEA 31/39 (79.5%) | decorrido 00:00:45 | restante estimado 00:00:11 | 14318 entradas antes de deduplicar
+18:36:41 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%AA
+18:36:41 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%AA
+18:36:41 | WARNING | VOCEA | letra ê | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:41 | INFO | VOCEA 32/39 (82.1%) | decorrido 00:00:46 | restante estimado 00:00:10 | 14318 entradas antes de deduplicar
+18:36:43 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%AD
+18:36:43 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%AD
+18:36:43 | WARNING | VOCEA | letra í | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:43 | INFO | VOCEA 33/39 (84.6%) | decorrido 00:00:48 | restante estimado 00:00:08 | 14318 entradas antes de deduplicar
+18:36:44 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%B3
+18:36:44 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%B3
+18:36:44 | WARNING | VOCEA | letra ó | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:44 | INFO | VOCEA 34/39 (87.2%) | decorrido 00:00:49 | restante estimado 00:00:07 | 14318 entradas antes de deduplicar
+18:36:46 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%B4
+18:36:46 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%B4
+18:36:46 | WARNING | VOCEA | letra ô | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:46 | INFO | VOCEA 35/39 (89.7%) | decorrido 00:00:51 | restante estimado 00:00:05 | 14318 entradas antes de deduplicar
+18:36:47 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%B5
+18:36:47 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%B5
+18:36:47 | WARNING | VOCEA | letra õ | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:47 | INFO | VOCEA 36/39 (92.3%) | decorrido 00:00:52 | restante estimado 00:00:04 | 14318 entradas antes de deduplicar
+18:36:49 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%BA
+18:36:49 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%BA
+18:36:49 | WARNING | VOCEA | letra ú | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:49 | INFO | VOCEA 37/39 (94.9%) | decorrido 00:00:54 | restante estimado 00:00:02 | 14318 entradas antes de deduplicar
+18:36:50 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%BC
+18:36:50 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%BC
+18:36:50 | WARNING | VOCEA | letra ü | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:50 | INFO | VOCEA 38/39 (97.4%) | decorrido 00:00:55 | restante estimado 00:00:01 | 14318 entradas antes de deduplicar
+18:36:52 | INFO | CONECTANDO | tentativa 1/3 | timeout 25s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A7
+18:36:52 | INFO | RECEBIDO | HTTP 200 | 9986 bytes | 0.1s | https://periodicos.sbu.unicamp.br/vocabulario/vocab/services.php?task=letter&arg=%C3%A7
+18:36:52 | WARNING | VOCEA | letra ç | XML sem termos reconhecíveis ou sem confirmação explícita de zero resultados.
+18:36:52 | INFO | VOCEA 39/39 (100.0%) | decorrido 00:00:57 | restante estimado 00:00:00 | 14318 entradas antes de deduplicar
+18:36:52 | ERROR | COLETA ENCERRADA: VOCEA não concluído. As respostas válidas permanecem no cache. Reexecute para retomar ou forneça --vocea-arquivo; --aceitar-vocea-parcial permite exportação explicitamente parcial.
+18:36:52 | ERROR | Se houver WinError 10060/timeout, verifique a conexão com a fonte indicada no log.
+18:36:52 | ERROR | Consulte coleta.log e falhas.json na pasta de saída, quando disponíveis. Nenhum novo TXT completo foi confirmado.
