@@ -1,0 +1,20 @@
+19:40:43 | INFO | CORPUS | 212 registros | 145 resumos PT elegíveis | {'sem resumo': 3, 'resumo não português/incerto': 63, 'triagem não científica provável': 1}
+19:40:43 | INFO | ETAPA 1/4 | Análise linguística do corpus
+19:40:44 | INFO | ETAPA 2/4 | Stopwords acadêmicas locais
+19:40:50 | INFO | REFERÊNCIA | 500/6981 resumos
+19:40:55 | INFO | REFERÊNCIA | 1000/6981 resumos
+19:41:00 | INFO | REFERÊNCIA | 1500/6981 resumos
+19:41:04 | INFO | REFERÊNCIA | 2000/6981 resumos
+19:41:09 | INFO | REFERÊNCIA | 2500/6981 resumos
+19:41:15 | INFO | REFERÊNCIA | 3000/6981 resumos
+19:41:19 | INFO | REFERÊNCIA | 3500/6981 resumos
+19:41:24 | INFO | REFERÊNCIA | 4000/6981 resumos
+19:41:29 | INFO | REFERÊNCIA | 4500/6981 resumos
+19:41:35 | INFO | REFERÊNCIA | 5000/6981 resumos
+19:41:40 | INFO | REFERÊNCIA | 5500/6981 resumos
+19:41:44 | INFO | REFERÊNCIA | 6000/6981 resumos
+19:41:49 | INFO | REFERÊNCIA | 6500/6981 resumos
+19:41:54 | INFO | REFERÊNCIA | 6981 resumos | 141 categorias normalizadas
+19:41:54 | INFO | ETAPA 3/4 | Extraindo expressões nominais
+19:41:55 | INFO | ETAPA 4/4 | Rede nativa VOSviewer
+19:41:55 | INFO | FIM | 124 nós | 1233 arestas | 18 compostos | 143 documentos

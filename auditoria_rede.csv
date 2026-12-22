@@ -1,231 +1,125 @@
-﻿id_rede;termo;ocorrencias_documentos;links;forca_total;ano_medio;origens
-1;aluno;41;165;637;2008.2683;VOCEA:preferido | palavra do resumo (lema)
-2;instituto;34;97;337;2006.7353;palavra do resumo
-3;benjamin;27;74;267;2006.1111;palavra do resumo
-4;constant;26;74;260;2005.8077;palavra do resumo
-5;desenvolver;25;119;341;2008.9600;palavra do resumo | palavra do resumo (lema)
-6;importância;23;97;249;2005.3913;palavra do resumo
-7;professor;22;92;285;2008.9545;VOCEA:preferido | palavra do resumo (lema)
-8;cegos;21;73;214;2008.9048;VOCEA:preferido
-9;deficiência;21;93;250;2007.9048;VOCEA:preferido
-10;ensino;21;94;281;2008.6190;VOCEA:preferido
-11;braille;18;48;141;2008.7222;palavra do resumo
-12;deficiência visual;18;94;255;2009.3889;composto temático explícito
-13;necessidade;18;89;237;2007.7222;VOCEA:preferido | palavra do resumo (lema)
-14;visão;18;53;144;2004.3333;VOCEA:preferido
-15;contribuir;16;73;194;2008.3125;palavra do resumo | palavra do resumo (lema)
-16;texto;15;35;78;2006.1333;palavra do resumo
-17;cega;14;40;90;2006.6429;palavra do resumo | palavra do resumo (lema)
-18;cegueira;14;62;139;2008.6429;palavra do resumo
-19;construção;14;58;148;2010.0714;VOCEA:preferido
-20;aprendizagem;13;69;163;2011.3846;palavra do resumo
-21;deficientes visuais;13;36;86;2006.7692;VOCEA:preferido
-22;educação;13;44;112;2005.8462;VOCEA:preferido
-23;escola;13;53;134;2007.4615;palavra do resumo
-24;especial;13;60;158;2007.3077;palavra do resumo | palavra do resumo (lema)
-25;ibc;13;22;71;2007.4615;palavra do resumo
-26;individuo;13;67;178;2008.5385;palavra do resumo | palavra do resumo (lema)
-27;janeiro;13;45;121;2008.6923;palavra do resumo
-28;acoes;12;48;120;2005.8333;palavra do resumo
-29;cego;12;40;87;2005.7500;palavra do resumo | palavra do resumo (lema)
-30;crianças;12;53;134;2009.2500;VOCEA:preferido
-31;formação;12;39;110;2008.6667;VOCEA:preferido
-32;inclusão;12;59;161;2009.5000;VOCEA:preferido
-33;investigar;12;58;150;2008.9167;palavra do resumo | palavra do resumo (lema)
-34;visual;12;50;122;2010.0833;palavra do resumo | palavra do resumo (lema)
-35;conceito;11;56;130;2009.0000;VOCEA:preferido | palavra do resumo (lema)
-36;crianca;11;38;87;2005.9091;palavra do resumo
-37;especifico;11;63;158;2010.0000;palavra do resumo (lema)
-38;experiencia;11;21;51;2006.1818;palavra do resumo
-39;proposta;11;51;121;2008.0000;VOCEA:preferido | palavra do resumo (lema)
-40;regular;11;32;103;2009.1818;palavra do resumo | palavra do resumo (lema)
-41;abordagem;10;55;132;2010.3000;palavra do resumo
-42;criar;10;35;82;2006.4000;palavra do resumo | palavra do resumo (lema)
-43;deficiente visual;10;39;88;2007.5000;VOCEA:preferido
-44;dificuldades;10;35;85;2006.3000;VOCEA:preferido
-45;ensino fundamental;10;49;132;2012.6000;VOCEA:preferido
-46;envolver;10;50;118;2007.4000;palavra do resumo | palavra do resumo (lema)
-47;escolas;10;46;113;2010.6000;VOCEA:preferido
-48;idade;10;22;47;2007.5000;VOCEA:preferido | palavra do resumo (lema)
-49;perspectiva;10;52;132;2010.8000;palavra do resumo
-50;aspecto;9;36;84;2007.4444;palavra do resumo (lema)
-51;aula;9;38;99;2009.5556;VOCEA:preferido | palavra do resumo (lema)
-52;autonomia;9;52;124;2010.1111;VOCEA:preferido
-53;buscar;9;39;100;2005.6667;palavra do resumo | palavra do resumo (lema)
-54;compreensão;9;31;73;2006.4444;VOCEA:preferido
-55;deficiente;9;32;80;2008.1111;palavra do resumo | palavra do resumo (lema)
-56;educação especial;9;44;111;2009.8889;composto temático explícito
-57;educação inclusiva;9;30;70;2008.3333;VOCEA:preferido
-58;fato;9;23;54;2004.7778;VOCEA:preferido | palavra do resumo (lema)
-59;instituição;9;31;77;2008.6667;VOCEA:preferido
-60;pedagogico;9;36;92;2009.2222;palavra do resumo | palavra do resumo (lema)
-61;recurso;9;33;77;2007.4444;VOCEA:preferido | palavra do resumo (lema)
-62;sujeito;9;32;75;2007.3333;VOCEA:preferido
-63;teorico;9;35;78;2009.5556;palavra do resumo | palavra do resumo (lema)
-64;acessibilidade;8;16;34;2012.2500;palavra do resumo
-65;adquirir;8;31;68;2009.8750;palavra do resumo (lema)
-66;baixa visao;8;17;37;2008.0000;VOCEA:preferido
-67;basear;8;37;81;2009.2500;palavra do resumo (lema)
-68;busca;8;21;45;2005.7500;palavra do resumo
-69;curso;8;26;58;2006.6250;palavra do resumo
-70;educacional;8;19;41;2007.1250;VOCEA:preferido | palavra do resumo (lema)
-71;entrevista;8;40;101;2009.3750;VOCEA:preferido | palavra do resumo (lema)
-72;louis;8;11;30;2009.2500;palavra do resumo
-73;metodologia;8;30;65;2010.1250;VOCEA:preferido
-74;necessario;8;30;66;2011.7500;palavra do resumo | palavra do resumo (lema)
-75;oferecer;8;23;48;2008.1250;palavra do resumo | palavra do resumo (lema)
-76;orientação e mobilidade;8;27;67;2008.2500;VOCEA:preferido
-77;papel;8;11;23;2006.1250;palavra do resumo
-78;participante;8;31;67;2011.3750;palavra do resumo (lema)
-79;participar;8;33;75;2008.2500;palavra do resumo | palavra do resumo (lema)
-80;pessoa;8;26;58;2011.0000;VOCEA:preferido
-81;possibilidades;8;26;59;2006.2500;VOCEA:preferido
-82;profissionais;8;24;53;2007.0000;VOCEA:preferido
-83;sistema braille;8;14;42;2009.3750;composto temático explícito
-84;atitude;7;24;53;2007.4286;palavra do resumo | palavra do resumo (lema)
-85;auxiliar;7;13;31;2008.0000;palavra do resumo | palavra do resumo (lema)
-86;brasileiro;7;19;41;2008.2857;palavra do resumo | palavra do resumo (lema)
-87;comunicação;7;29;67;2009.1429;VOCEA:preferido
-88;conhecer;7;19;45;2009.8571;palavra do resumo | palavra do resumo (lema)
-89;cotidiano;7;18;39;2005.4286;VOCEA:preferido | palavra do resumo (lema)
-90;discutir;7;22;53;2008.8571;palavra do resumo | palavra do resumo (lema)
-91;escolar;7;17;38;2008.5714;VOCEA:preferido
-92;estudantes;7;35;81;2013.5714;VOCEA:preferido
-93;fisico;7;33;75;2011.5714;palavra do resumo | palavra do resumo (lema)
-94;gerar;7;25;54;2007.0000;palavra do resumo | palavra do resumo (lema)
-95;inclusiva;7;25;60;2011.8571;VOCEA:preferido
-96;materiais;7;29;70;2009.5714;VOCEA:preferido
-97;modo;7;12;28;2007.4286;palavra do resumo | palavra do resumo (lema)
-98;movimento;7;35;80;2007.2857;VOCEA:preferido | palavra do resumo (lema)
-99;participação;7;18;41;2008.8571;VOCEA:preferido
-100;perceber;7;7;15;2007.8571;palavra do resumo | palavra do resumo (lema)
-101;pessoas com deficiência visual;7;31;69;2011.5714;VOCEA:preferido
-102;pretender;7;7;14;2003.0000;palavra do resumo (lema)
-103;princípios;7;24;57;2008.0000;VOCEA:preferido
-104;promover;7;25;55;2007.2857;palavra do resumo | palavra do resumo (lema)
-105;reflexão;7;25;54;2006.5714;VOCEA:preferido
-106;relatar;7;21;46;2011.2857;palavra do resumo | palavra do resumo (lema)
-107;sentido;7;24;53;2009.2857;VOCEA:preferido
-108;sujeitos;7;39;93;2010.2857;VOCEA:preferido
-109;tomar;7;19;42;2007.7143;palavra do resumo | palavra do resumo (lema)
-110;adaptação;6;29;68;2014.8333;VOCEA:preferido
-111;aplicabilidade;6;28;62;2011.6667;palavra do resumo
-112;atendimento;6;19;41;2006.5000;VOCEA:preferido
-113;autor;6;19;42;2009.1667;VOCEA:preferido | palavra do resumo (lema)
-114;ação;6;17;38;2008.8333;VOCEA:preferido
-115;benefícios;6;29;63;2009.0000;VOCEA:preferido
-116;cognitivo;6;13;26;2005.5000;VOCEA:preferido | palavra do resumo (lema)
-117;conclui-se;6;17;37;2010.1667;palavra do resumo
-118;conhecimento;6;18;39;2010.5000;VOCEA:preferido
-119;conhecimentos;6;16;33;2010.1667;VOCEA:preferido
-120;consciencia;6;17;35;2005.1667;palavra do resumo
-121;construir;6;28;63;2008.3333;palavra do resumo | palavra do resumo (lema)
-122;contribuições;6;16;34;2009.8333;VOCEA:preferido
-123;destacar;6;23;50;2009.8333;palavra do resumo | palavra do resumo (lema)
-124;docente;6;28;71;2009.6667;VOCEA:preferido | palavra do resumo (lema)
-125;educativo;6;19;40;2006.6667;palavra do resumo (lema)
-126;entender;6;10;22;2003.0000;palavra do resumo | palavra do resumo (lema)
-127;especializar;6;17;39;2008.0000;palavra do resumo (lema)
-128;estabelecer;6;13;26;2008.0000;palavra do resumo | palavra do resumo (lema)
-129;finalidade;6;23;50;2011.5000;palavra do resumo | palavra do resumo (lema)
-130;funcao;6;4;8;2008.6667;palavra do resumo
-131;garantir;6;19;42;2009.8333;palavra do resumo | palavra do resumo (lema)
-132;historico;6;7;14;2006.8333;palavra do resumo | palavra do resumo (lema)
-133;instituições;6;16;35;2007.0000;VOCEA:preferido
-134;integracao;6;15;34;2006.3333;VOCEA:preferido
-135;interesse;6;15;31;2009.0000;palavra do resumo | palavra do resumo (lema)
-136;levar;6;19;40;2006.6667;palavra do resumo (lema)
-137;literatura;6;22;51;2009.6667;VOCEA:preferido
-138;longo;6;21;49;2009.8333;palavra do resumo | palavra do resumo (lema)
-139;maneira;6;19;39;2009.1667;palavra do resumo | palavra do resumo (lema)
-140;meninos;6;12;34;2007.3333;VOCEA:preferido
-141;orientaçao;6;13;28;2008.1667;VOCEA:preferido
-142;percepcao;6;15;31;2008.1667;palavra do resumo
-143;possibilitar;6;19;39;2006.6667;palavra do resumo | palavra do resumo (lema)
-144;postura;6;12;25;2004.8333;VOCEA:preferido | palavra do resumo (lema)
-145;realidade;6;16;32;2009.6667;VOCEA:preferido | palavra do resumo (lema)
-146;resposta;6;8;19;2005.6667;palavra do resumo | palavra do resumo (lema)
-147;seculo;6;5;10;2007.1667;palavra do resumo | palavra do resumo (lema)
-148;seguir;6;7;15;2007.6667;palavra do resumo | palavra do resumo (lema)
-149;subnormal;6;6;17;1999.8333;palavra do resumo
-150;tais;6;13;31;2009.1667;palavra do resumo
-151;tornar;6;15;32;2007.0000;palavra do resumo | palavra do resumo (lema)
-152;tratar;6;14;28;2009.1667;palavra do resumo (lema)
-153;trazer;6;13;31;2007.6667;palavra do resumo (lema)
-154;utilizacao;6;18;39;2006.0000;palavra do resumo
-155;visar;6;27;58;2009.6667;palavra do resumo (lema)
-156;vista;6;14;32;2004.1667;palavra do resumo | palavra do resumo (lema)
-157;viver;6;1;2;2004.8333;VOCEA:preferido | palavra do resumo (lema)
-158;voltar;6;17;36;2007.8333;palavra do resumo (lema)
-159;abrir;5;9;19;2009.4000;palavra do resumo (lema)
-160;acesso;5;13;31;2006.4000;VOCEA:preferido
-161;aluna;5;20;46;2010.2000;palavra do resumo | palavra do resumo (lema)
-162;aplicação;5;5;10;2010.4000;VOCEA:preferido
-163;atual;5;8;16;2007.4000;palavra do resumo | palavra do resumo (lema)
-164;atuar;5;18;42;2010.2000;palavra do resumo | palavra do resumo (lema)
-165;autora;5;4;8;2004.4000;palavra do resumo | palavra do resumo (lema)
-166;capaz;5;9;18;2008.6000;palavra do resumo | palavra do resumo (lema)
-167;caracterizar;5;17;37;2011.8000;palavra do resumo | palavra do resumo (lema)
-168;compreender;5;9;19;2006.6000;palavra do resumo | palavra do resumo (lema)
-169;concluir;5;11;23;2010.2000;palavra do resumo | palavra do resumo (lema)
-170;conclusao;5;10;20;2010.0000;palavra do resumo
-171;criança cega;5;7;15;2005.2000;VOCEA:preferido
-172;cultural;5;5;10;2004.6000;palavra do resumo | palavra do resumo (lema)
-173;cursos;5;18;39;2009.8000;VOCEA:preferido
-174;deficiências;5;9;20;2009.8000;VOCEA:preferido
-175;desempenho;5;9;19;2005.2000;VOCEA:preferido
-176;disso;5;9;19;2009.4000;palavra do resumo
-177;diversidade;5;11;22;2006.4000;VOCEA:preferido
-178;elemento;5;19;42;2007.8000;palavra do resumo | palavra do resumo (lema)
-179;epoca;5;8;19;2006.8000;palavra do resumo | palavra do resumo (lema)
-180;espaço;5;18;37;2010.6000;VOCEA:preferido
-181;especificamente;5;9;18;2011.0000;palavra do resumo
-182;evolução;5;8;16;2004.0000;VOCEA:preferido
-183;exigir;5;7;14;2007.4000;palavra do resumo | palavra do resumo (lema)
-184;existir;5;7;15;2007.8000;palavra do resumo (lema)
-185;formar;5;4;8;2004.8000;VOCEA:preferido | palavra do resumo (lema)
-186;fundamentar;5;11;23;2005.8000;palavra do resumo (lema)
-187;habilidades;5;14;30;2009.2000;VOCEA:preferido
-188;ideia;5;11;24;2007.6000;palavra do resumo | palavra do resumo (lema)
-189;imagem;5;9;18;2007.4000;palavra do resumo | palavra do resumo (lema)
-190;independencia;5;27;59;2012.6000;palavra do resumo
-191;inserção;5;19;41;2010.8000;VOCEA:preferido
-192;instrumento;5;4;9;2007.2000;VOCEA:preferido
-193;intervencao;5;11;25;2007.6000;palavra do resumo
-194;junto;5;7;14;2009.4000;palavra do resumo
-195;leitura;5;6;13;2010.2000;VOCEA:preferido
-196;linha;5;17;38;2011.0000;VOCEA:preferido | palavra do resumo (lema)
-197;marcar;5;6;12;2007.0000;palavra do resumo | palavra do resumo (lema)
-198;matemática;5;7;16;2007.0000;VOCEA:preferido
-199;matricular;5;13;32;2009.6000;palavra do resumo (lema)
-200;mobilidade;5;17;36;2010.6000;VOCEA:preferido
-201;motor;5;12;25;2005.2000;palavra do resumo | palavra do resumo (lema)
-202;natureza;5;14;30;2010.0000;VOCEA:preferido
-203;objeto;5;11;25;2003.2000;palavra do resumo
-204;om;5;16;40;2010.0000;palavra do resumo
-205;oportunidade;5;8;18;2011.4000;palavra do resumo | palavra do resumo (lema)
-206;ordem;5;7;16;2007.0000;VOCEA:preferido | palavra do resumo (lema)
-207;perda;5;16;36;2007.0000;palavra do resumo
-208;possuir;5;20;42;2007.6000;palavra do resumo | palavra do resumo (lema)
-209;principalmente;5;11;24;2008.2000;palavra do resumo
-210;projeto;5;20;42;2006.4000;VOCEA:preferido
-211;propiciar;5;23;50;2013.2000;palavra do resumo | palavra do resumo (lema)
-212;propoe;5;14;30;2006.4000;palavra do resumo
-213;publicar;5;8;16;2001.2000;palavra do resumo (lema)
-214;realizacao;5;13;27;2005.6000;palavra do resumo
-215;rede;5;11;27;2007.0000;VOCEA:preferido
-216;referencial;5;7;14;2012.6000;palavra do resumo
-217;reflexões;5;10;21;2005.6000;VOCEA:preferido
-218;relativo;5;14;37;2005.4000;palavra do resumo (lema)
-219;revelar;5;13;29;2006.6000;palavra do resumo | palavra do resumo (lema)
-220;revisão;5;15;33;2007.8000;VOCEA:preferido
-221;serviços;5;13;28;2008.6000;VOCEA:preferido
-222;situacoes;5;7;14;2002.6000;palavra do resumo
-223;tema;5;6;13;2007.6000;palavra do resumo | palavra do resumo (lema)
-224;tendo;5;19;41;2006.2000;palavra do resumo
-225;turma;5;18;42;2012.2000;palavra do resumo | palavra do resumo (lema)
-226;técnicas;5;13;27;2007.4000;VOCEA:preferido
-227;verificar;5;19;42;2007.4000;palavra do resumo | palavra do resumo (lema)
-228;via;5;15;33;2009.0000;palavra do resumo | palavra do resumo (lema)
-229;vidente;5;15;32;2008.4000;palavra do resumo | palavra do resumo (lema)
-230;âmbito;5;6;12;2009.2000;palavra do resumo
+﻿id;termo;ocorrencias_documentos;links;forca_total;origens
+1;pessoa cega;35;77;250;VOCEA:preferido | composto/exceção temática explícita | normalização explícita | variante lematizada de composto
+2;aluno;33;85;325;VOCEA:preferido | normalização explícita
+3;trabalho;30;75;267;VOCEA:preferido
+4;pessoa com deficiência visual;23;66;192;VOCEA:preferido | composto/exceção temática explícita | normalização explícita
+5;professor;22;45;151;VOCEA:preferido
+6;desenvolvimento;21;62;191;VOCEA:preferido
+7;escola;20;58;179;VOCEA:preferido | normalização explícita | substantivo (lema)
+8;braille;18;27;80;substantivo (lema)
+9;ensino;18;49;160;VOCEA:preferido
+10;visão;18;21;60;VOCEA:preferido
+11;deficiência;17;40;106;VOCEA:preferido
+12;deficiência visual;17;46;133;composto/exceção temática explícita | normalização explícita
+13;pessoa;17;44;121;VOCEA:preferido
+14;ação;16;41;108;VOCEA:preferido | normalização explícita
+15;criança;16;34;97;VOCEA:preferido | normalização explícita
+16;texto;15;20;47;substantivo (lema)
+17;atividade;14;45;127;VOCEA:preferido
+18;cegueira;14;36;89;substantivo (lema)
+19;construção;14;42;108;VOCEA:preferido
+20;sujeito;14;50;135;VOCEA:preferido | normalização explícita
+21;aprendizagem;13;46;119;substantivo (lema)
+22;educação;13;37;91;VOCEA:preferido
+23;experiência;13;23;53;normalização explícita
+24;sociedade;13;27;69;VOCEA:preferido
+25;vida;13;17;43;VOCEA:preferido
+26;conhecimento;12;23;56;VOCEA:preferido | normalização explícita
+27;formação;12;30;78;VOCEA:preferido
+28;inclusão;12;42;115;VOCEA:preferido
+29;ponto;12;25;62;VOCEA:preferido
+30;mundo;11;22;51;VOCEA:preferido
+31;conceito;10;36;91;VOCEA:preferido
+32;dificuldades;10;25;64;VOCEA:preferido
+33;pais;10;9;20;VOCEA:preferido
+34;aula;9;26;70;VOCEA:preferido
+35;autonomia;9;39;101;VOCEA:preferido
+36;educação especial;9;29;78;composto/exceção temática explícita
+37;educação inclusiva;9;22;53;VOCEA:preferido | composto/exceção temática explícita | variante lematizada de composto
+38;ensino fundamental;9;29;82;VOCEA:preferido
+39;recurso;9;19;45;VOCEA:preferido
+40;situação;9;19;40;VOCEA:preferido | normalização explícita
+41;acessibilidade;8;14;28;substantivo (lema)
+42;baixa visão;8;9;21;VOCEA:preferido | composto/exceção temática explícita | normalização explícita
+43;compreensão;8;16;38;VOCEA:preferido
+44;espaço;8;16;42;VOCEA:preferido
+45;homem;8;11;23;substantivo (lema)
+46;indivíduo;8;26;66;normalização explícita
+47;orientação e mobilidade;8;23;57;VOCEA:preferido | composto/exceção temática explícita
+48;presente trabalho;8;15;31;composto extraído: padrão nominal + logDice
+49;profissional;8;20;43;VOCEA:preferido
+50;sistema braille;8;8;23;composto/exceção temática explícita
+51;atitude;7;20;43;substantivo (lema)
+52;criança cega;7;9;21;VOCEA:preferido | composto/exceção temática explícita | variante lematizada de composto
+53;direitos;7;5;10;VOCEA:preferido
+54;entrevista;7;23;55;VOCEA:preferido
+55;materiais;7;21;57;VOCEA:preferido
+56;participação;7;11;26;VOCEA:preferido
+57;princípios;7;19;46;VOCEA:preferido
+58;práticas;7;19;51;VOCEA:preferido
+59;adaptação;6;22;52;VOCEA:preferido
+60;aplicabilidade;6;19;43;substantivo (lema)
+61;atendimento;6;9;18;VOCEA:preferido
+62;benefícios;6;21;46;VOCEA:preferido
+63;cidade;6;9;20;VOCEA:preferido
+64;comunicação;6;18;40;VOCEA:preferido
+65;consciência;6;9;23;VOCEA:preferido | normalização explícita
+66;criancas deficientes visuais;6;7;15;VOCEA:preferido | variante lematizada de composto
+67;curso;6;11;25;substantivo (lema)
+68;estudantes;6;20;49;VOCEA:preferido
+69;finalidade;6;20;46;substantivo (lema)
+70;função;6;4;8;normalização explícita
+71;informação;6;6;14;VOCEA:preferido
+72;interesse;6;12;27;substantivo (lema)
+73;literatura;6;21;49;VOCEA:preferido
+74;momento;6;7;15;substantivo (lema)
+75;movimento;6;17;43;VOCEA:preferido
+76;orientação;6;14;31;VOCEA:preferido | normalização explícita
+77;percepção;6;11;25;normalização explícita
+78;postura;6;6;15;VOCEA:preferido
+79;programa;6;19;46;VOCEA:preferido
+80;realidade;6;20;41;VOCEA:preferido
+81;reflexão;6;12;25;VOCEA:preferido
+82;resposta;6;7;18;substantivo (lema)
+83;século;6;4;9;normalização explícita
+84;vista;6;10;23;substantivo (lema)
+85;acesso;5;11;27;VOCEA:preferido
+86;aluno com deficiência visual;5;12;27;composto/exceção temática explícita
+87;alunos com necessidades;5;9;21;composto extraído: padrão nominal + logDice
+88;alunos deficientes visuais;5;11;28;composto extraído: padrão nominal + logDice
+89;aplicação;5;4;8;VOCEA:preferido
+90;autor;5;5;10;VOCEA:preferido
+91;autora;5;1;2;substantivo (lema)
+92;breve;5;3;6;substantivo (lema)
+93;busca;5;5;12;substantivo (lema)
+94;condicoes;5;11;25;substantivo (lema)
+95;desempenho;5;6;13;VOCEA:preferido
+96;docente;5;17;40;VOCEA:preferido
+97;década;5;5;11;VOCEA:preferido
+98;elemento;5;13;30;substantivo (lema)
+99;estudo de caso;5;16;36;composto/exceção temática explícita
+100;evolução;5;9;19;VOCEA:preferido
+101;habilidades;5;8;18;VOCEA:preferido
+102;história;5;1;4;VOCEA:preferido
+103;ideia;5;6;14;substantivo (lema)
+104;independência;5;24;56;normalização explícita
+105;instituição;5;10;21;VOCEA:preferido
+106;instrumento;5;4;8;VOCEA:preferido
+107;integração;5;10;20;VOCEA:preferido | normalização explícita
+108;leitura;5;6;13;VOCEA:preferido
+109;mobilidade;5;14;30;VOCEA:preferido
+110;natureza;5;7;16;VOCEA:preferido
+111;objeto;5;6;13;substantivo (lema)
+112;oportunidade;5;6;13;substantivo (lema)
+113;perda;5;12;27;substantivo (lema)
+114;pessoas deficientes;5;4;9;VOCEA:preferido | variante lematizada de composto
+115;projeto;5;10;21;VOCEA:preferido
+116;prática;5;12;28;VOCEA:preferido
+117;realização;5;10;22;normalização explícita
+118;referencial;5;4;8;substantivo (lema)
+119;reflexões;5;9;19;VOCEA:preferido
+120;regular de ensino;5;9;20;composto extraído: padrão nominal + logDice
+121;revisão;5;11;24;VOCEA:preferido
+122;tema;5;6;13;substantivo (lema)
+123;via;5;7;17;substantivo (lema)
+124;âmbito;5;4;9;substantivo (lema)
